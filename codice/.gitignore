@@ -1,0 +1,21 @@
+# Build Maven ed Eclipse
+target/
+bin/
+*.class
+
+# Database H2
+*.mv.db
+*.trace.db
+
+# Log
+*.log
+logs/
+
+# Metadati locali di Eclipse e dell'IDE
+.metadata/
+.settings/
+*.launch
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
