@@ -12,4 +12,4 @@ Sistema software in Java per la gestione operativa di una biblioteca universitar
 * `codice/UL360_UniLibrary/` — Progetto Eclipse/Maven con sorgenti Java, database embedded H2 e test JUnit 5.
 
 ## Documentazione
-* [Project Plan](documenti/Project_Plan/01_Project_Plan.pdf)
+* [Project Plan](documenti/01_ProjectPlan/Project_Plan.pdf)
