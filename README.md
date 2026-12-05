@@ -13,3 +13,4 @@ Sistema software in Java per la gestione operativa di una biblioteca universitar
 
 ## Documentazione
 * [Project Plan](documenti/01_ProjectPlan/Project_Plan.pdf)
+* [Requisiti](documenti/03_Requisiti/Requisiti.pdf)
