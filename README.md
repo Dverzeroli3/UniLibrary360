@@ -1,6 +1,6 @@
 # UniLibrary360
 
-Sistema software in Java per la gestione operativa di una biblioteca universitaria (catalogo, copie fisiche, prestiti, code di prenotazione e sanzioni).
+Sistema software in Java per la gestione operativa di una biblioteca universitaria
 
 ## Team di sviluppo
 * **Daniel Verzeroli** (Matricola: 1099658)
