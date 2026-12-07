@@ -4,7 +4,7 @@
 	"name": "UniLibrary360",
 	"author": "D. Verzeroli, L. Raineri, F. Raineri",
 	"company": "Università degli Studi di Bergamo",
-	"version": "3.0",
+	"version": "4.0",
 	"ownedElements": [
 		{
 			"_type": "UMLModel",
@@ -17,6 +17,399 @@
 			"visibility": "public",
 			"ownedElements": [
 				{
+					"_type": "UMLPackageDiagram",
+					"_id": "ARCH_DIAG_PACKAGE",
+					"_parent": {
+						"$ref": "UL360_MODEL_DESIGN"
+					},
+					"name": "0 - Package Diagram (architettura a strati)",
+					"visible": true,
+					"defaultDiagram": true,
+					"ownedViews": [
+						{
+							"_type": "UMLClassView",
+							"_id": "ARCH_V_App",
+							"_parent": {
+								"$ref": "ARCH_DIAG_PACKAGE"
+							},
+							"model": {
+								"$ref": "CLS_App"
+							},
+							"left": 60,
+							"top": 70,
+							"width": 150,
+							"height": 60,
+							"autoResize": false,
+							"suppressAttributes": true,
+							"suppressOperations": true
+						},
+						{
+							"_type": "UMLPackageView",
+							"_id": "ARCH_V_gui",
+							"_parent": {
+								"$ref": "ARCH_DIAG_PACKAGE"
+							},
+							"model": {
+								"$ref": "PKG_GUI"
+							},
+							"left": 330,
+							"top": 60,
+							"width": 190,
+							"height": 80,
+							"autoResize": false,
+							"showNamespace": false
+						},
+						{
+							"_type": "UMLPackageView",
+							"_id": "ARCH_V_servizi",
+							"_parent": {
+								"$ref": "ARCH_DIAG_PACKAGE"
+							},
+							"model": {
+								"$ref": "PKG_SERVIZI"
+							},
+							"left": 330,
+							"top": 240,
+							"width": 190,
+							"height": 80,
+							"autoResize": false,
+							"showNamespace": false
+						},
+						{
+							"_type": "UMLPackageView",
+							"_id": "ARCH_V_config",
+							"_parent": {
+								"$ref": "ARCH_DIAG_PACKAGE"
+							},
+							"model": {
+								"$ref": "PKG_CONFIG"
+							},
+							"left": 760,
+							"top": 240,
+							"width": 160,
+							"height": 80,
+							"autoResize": false,
+							"showNamespace": false
+						},
+						{
+							"_type": "UMLPackageView",
+							"_id": "ARCH_V_jdbc",
+							"_parent": {
+								"$ref": "ARCH_DIAG_PACKAGE"
+							},
+							"model": {
+								"$ref": "PKG_JDBC"
+							},
+							"left": 40,
+							"top": 420,
+							"width": 190,
+							"height": 80,
+							"autoResize": false,
+							"showNamespace": true
+						},
+						{
+							"_type": "UMLPackageView",
+							"_id": "ARCH_V_persistenza",
+							"_parent": {
+								"$ref": "ARCH_DIAG_PACKAGE"
+							},
+							"model": {
+								"$ref": "PKG_PERSISTENZA"
+							},
+							"left": 330,
+							"top": 420,
+							"width": 190,
+							"height": 80,
+							"autoResize": false,
+							"showNamespace": false
+						},
+						{
+							"_type": "UMLPackageView",
+							"_id": "ARCH_V_dominio",
+							"_parent": {
+								"$ref": "ARCH_DIAG_PACKAGE"
+							},
+							"model": {
+								"$ref": "PKG_DOMINIO"
+							},
+							"left": 330,
+							"top": 600,
+							"width": 190,
+							"height": 80,
+							"autoResize": false,
+							"showNamespace": false
+						},
+						{
+							"_type": "UMLPackageView",
+							"_id": "ARCH_V_politica",
+							"_parent": {
+								"$ref": "ARCH_DIAG_PACKAGE"
+							},
+							"model": {
+								"$ref": "PKG_POLITICA"
+							},
+							"left": 680,
+							"top": 600,
+							"width": 190,
+							"height": 80,
+							"autoResize": false,
+							"showNamespace": true
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "ARCH_V_ARCH_DEP_gui_servizi",
+							"_parent": {
+								"$ref": "ARCH_DIAG_PACKAGE"
+							},
+							"model": {
+								"$ref": "ARCH_DEP_gui_servizi"
+							},
+							"tail": {
+								"$ref": "ARCH_V_gui"
+							},
+							"head": {
+								"$ref": "ARCH_V_servizi"
+							},
+							"lineStyle": 1,
+							"points": "425:140;425:240"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "ARCH_V_ARCH_DEP_gui_dominio",
+							"_parent": {
+								"$ref": "ARCH_DIAG_PACKAGE"
+							},
+							"model": {
+								"$ref": "ARCH_DEP_gui_dominio"
+							},
+							"tail": {
+								"$ref": "ARCH_V_gui"
+							},
+							"head": {
+								"$ref": "ARCH_V_dominio"
+							},
+							"lineStyle": 1,
+							"points": "330:100;300:100;300:640;330:640"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "ARCH_V_ARCH_DEP_servizi_persistenza",
+							"_parent": {
+								"$ref": "ARCH_DIAG_PACKAGE"
+							},
+							"model": {
+								"$ref": "ARCH_DEP_servizi_persistenza"
+							},
+							"tail": {
+								"$ref": "ARCH_V_servizi"
+							},
+							"head": {
+								"$ref": "ARCH_V_persistenza"
+							},
+							"lineStyle": 1,
+							"points": "425:320;425:420"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "ARCH_V_ARCH_DEP_servizi_dominio",
+							"_parent": {
+								"$ref": "ARCH_DIAG_PACKAGE"
+							},
+							"model": {
+								"$ref": "ARCH_DEP_servizi_dominio"
+							},
+							"tail": {
+								"$ref": "ARCH_V_servizi"
+							},
+							"head": {
+								"$ref": "ARCH_V_dominio"
+							},
+							"lineStyle": 1,
+							"points": "520:298;560:305;560:620;520:626"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "ARCH_V_ARCH_DEP_servizi_config",
+							"_parent": {
+								"$ref": "ARCH_DIAG_PACKAGE"
+							},
+							"model": {
+								"$ref": "ARCH_DEP_servizi_config"
+							},
+							"tail": {
+								"$ref": "ARCH_V_servizi"
+							},
+							"head": {
+								"$ref": "ARCH_V_config"
+							},
+							"lineStyle": 1,
+							"points": "520:280;760:280"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "ARCH_V_ARCH_DEP_jdbc_persistenza",
+							"_parent": {
+								"$ref": "ARCH_DIAG_PACKAGE"
+							},
+							"model": {
+								"$ref": "ARCH_DEP_jdbc_persistenza"
+							},
+							"tail": {
+								"$ref": "ARCH_V_jdbc"
+							},
+							"head": {
+								"$ref": "ARCH_V_persistenza"
+							},
+							"lineStyle": 1,
+							"points": "230:460;330:460"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "ARCH_V_ARCH_DEP_jdbc_dominio",
+							"_parent": {
+								"$ref": "ARCH_DIAG_PACKAGE"
+							},
+							"model": {
+								"$ref": "ARCH_DEP_jdbc_dominio"
+							},
+							"tail": {
+								"$ref": "ARCH_V_jdbc"
+							},
+							"head": {
+								"$ref": "ARCH_V_dominio"
+							},
+							"lineStyle": 1,
+							"points": "199:500;361:600"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "ARCH_V_ARCH_DEP_persistenza_dominio",
+							"_parent": {
+								"$ref": "ARCH_DIAG_PACKAGE"
+							},
+							"model": {
+								"$ref": "ARCH_DEP_persistenza_dominio"
+							},
+							"tail": {
+								"$ref": "ARCH_V_persistenza"
+							},
+							"head": {
+								"$ref": "ARCH_V_dominio"
+							},
+							"lineStyle": 1,
+							"points": "425:500;425:600"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "ARCH_V_ARCH_DEP_dominio_politica",
+							"_parent": {
+								"$ref": "ARCH_DIAG_PACKAGE"
+							},
+							"model": {
+								"$ref": "ARCH_DEP_dominio_politica"
+							},
+							"tail": {
+								"$ref": "ARCH_V_dominio"
+							},
+							"head": {
+								"$ref": "ARCH_V_politica"
+							},
+							"lineStyle": 1,
+							"points": "520:640;680:640"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "ARCH_V_ARCH_DEP_politica_config",
+							"_parent": {
+								"$ref": "ARCH_DIAG_PACKAGE"
+							},
+							"model": {
+								"$ref": "ARCH_DEP_politica_config"
+							},
+							"tail": {
+								"$ref": "ARCH_V_politica"
+							},
+							"head": {
+								"$ref": "ARCH_V_config"
+							},
+							"lineStyle": 1,
+							"points": "782:600;833:320"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "ARCH_V_ARCH_DEP_App_gui",
+							"_parent": {
+								"$ref": "ARCH_DIAG_PACKAGE"
+							},
+							"model": {
+								"$ref": "ARCH_DEP_App_gui"
+							},
+							"tail": {
+								"$ref": "ARCH_V_App"
+							},
+							"head": {
+								"$ref": "ARCH_V_gui"
+							},
+							"lineStyle": 1,
+							"points": "210:100;330:100"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "ARCH_V_ARCH_DEP_App_servizi",
+							"_parent": {
+								"$ref": "ARCH_DIAG_PACKAGE"
+							},
+							"model": {
+								"$ref": "ARCH_DEP_App_servizi"
+							},
+							"tail": {
+								"$ref": "ARCH_V_App"
+							},
+							"head": {
+								"$ref": "ARCH_V_servizi"
+							},
+							"lineStyle": 1,
+							"points": "183:130;361:240"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "ARCH_V_ARCH_DEP_App_jdbc",
+							"_parent": {
+								"$ref": "ARCH_DIAG_PACKAGE"
+							},
+							"model": {
+								"$ref": "ARCH_DEP_App_jdbc"
+							},
+							"tail": {
+								"$ref": "ARCH_V_App"
+							},
+							"head": {
+								"$ref": "ARCH_V_jdbc"
+							},
+							"lineStyle": 1,
+							"points": "135:130;135:460;135:460"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "ARCH_V_ARCH_DEP_App_config",
+							"_parent": {
+								"$ref": "ARCH_DIAG_PACKAGE"
+							},
+							"model": {
+								"$ref": "ARCH_DEP_App_config"
+							},
+							"tail": {
+								"$ref": "ARCH_V_App"
+							},
+							"head": {
+								"$ref": "ARCH_V_config"
+							},
+							"lineStyle": 1,
+							"points": "135:70;135:40;840:40;840:240"
+						}
+					]
+				},
+				{
 					"_type": "UMLClassDiagram",
 					"_id": "DIAG_1",
 					"_parent": {
@@ -24,7 +417,7 @@
 					},
 					"name": "1 - Dominio",
 					"visible": true,
-					"defaultDiagram": true,
+					"defaultDiagram": false,
 					"ownedViews": [
 						{
 							"_type": "UMLClassView",
@@ -3071,9 +3464,39 @@
 															"isID": false
 														}
 													]
+												},
+												{
+													"_type": "UMLDependency",
+													"_id": "ARCH_DEP_gui_servizi",
+													"_parent": {
+														"$ref": "PKG_GUI"
+													},
+													"source": {
+														"$ref": "PKG_GUI"
+													},
+													"target": {
+														"$ref": "PKG_SERVIZI"
+													},
+													"visibility": "public",
+													"name": ""
+												},
+												{
+													"_type": "UMLDependency",
+													"_id": "ARCH_DEP_gui_dominio",
+													"_parent": {
+														"$ref": "PKG_GUI"
+													},
+													"source": {
+														"$ref": "PKG_GUI"
+													},
+													"target": {
+														"$ref": "PKG_DOMINIO"
+													},
+													"visibility": "public",
+													"name": ""
 												}
 											],
-											"documentation": "Livello di presentazione: interfaccia grafica Swing (requisiti GUI.*). Usa solo i servizi."
+											"documentation": "Strato di presentazione (Swing): finestre e pannelli per ruolo. Chiama solo i servizi; riceve oggetti di dominio da mostrare."
 										},
 										{
 											"_type": "UMLPackage",
@@ -5523,9 +5946,54 @@
 															"documentation": "UC24, UC25; idempotente nello stesso giorno"
 														}
 													]
+												},
+												{
+													"_type": "UMLDependency",
+													"_id": "ARCH_DEP_servizi_persistenza",
+													"_parent": {
+														"$ref": "PKG_SERVIZI"
+													},
+													"source": {
+														"$ref": "PKG_SERVIZI"
+													},
+													"target": {
+														"$ref": "PKG_PERSISTENZA"
+													},
+													"visibility": "public",
+													"name": ""
+												},
+												{
+													"_type": "UMLDependency",
+													"_id": "ARCH_DEP_servizi_dominio",
+													"_parent": {
+														"$ref": "PKG_SERVIZI"
+													},
+													"source": {
+														"$ref": "PKG_SERVIZI"
+													},
+													"target": {
+														"$ref": "PKG_DOMINIO"
+													},
+													"visibility": "public",
+													"name": ""
+												},
+												{
+													"_type": "UMLDependency",
+													"_id": "ARCH_DEP_servizi_config",
+													"_parent": {
+														"$ref": "PKG_SERVIZI"
+													},
+													"source": {
+														"$ref": "PKG_SERVIZI"
+													},
+													"target": {
+														"$ref": "PKG_CONFIG"
+													},
+													"visibility": "public",
+													"name": ""
 												}
 											],
-											"documentation": "Livello applicativo: un servizio per area funzionale; realizza i casi d'uso e le regole di business, gestisce le transazioni."
+											"documentation": "Strato applicativo: un servizio per area funzionale, realizza i casi d'uso, applica le regole di business e coordina i repository."
 										},
 										{
 											"_type": "UMLPackage",
@@ -6254,9 +6722,24 @@
 																	"documentation": "PER.4"
 																}
 															]
+														},
+														{
+															"_type": "UMLDependency",
+															"_id": "ARCH_DEP_politica_config",
+															"_parent": {
+																"$ref": "PKG_POLITICA"
+															},
+															"source": {
+																"$ref": "PKG_POLITICA"
+															},
+															"target": {
+																"$ref": "PKG_CONFIG"
+															},
+															"visibility": "public",
+															"name": ""
 														}
 													],
-													"documentation": "Pattern Strategy: regole di prestito differenziate per Studente e Docente (parametri PER)."
+													"documentation": "Strategy PoliticaPrestito con le regole per Studente e Docente (PER.1-PER.5)."
 												},
 												{
 													"_type": "UMLEnumeration",
@@ -9418,9 +9901,24 @@
 															"documentation": "es. PRE.1, PRN.1"
 														}
 													]
+												},
+												{
+													"_type": "UMLDependency",
+													"_id": "ARCH_DEP_dominio_politica",
+													"_parent": {
+														"$ref": "PKG_DOMINIO"
+													},
+													"source": {
+														"$ref": "PKG_DOMINIO"
+													},
+													"target": {
+														"$ref": "PKG_POLITICA"
+													},
+													"visibility": "public",
+													"name": ""
 												}
 											],
-											"documentation": "Livello di dominio: entita' del problema con stato e controlli locali (macchine a stati del Doc. 3)."
+											"documentation": "Strato di dominio: entita', enumerazioni degli stati, criteri di ricerca ed eccezione di business. Non dipende da nessun altro strato."
 										},
 										{
 											"_type": "UMLPackage",
@@ -9975,9 +10473,39 @@
 																	"parameters": []
 																}
 															]
+														},
+														{
+															"_type": "UMLDependency",
+															"_id": "ARCH_DEP_jdbc_persistenza",
+															"_parent": {
+																"$ref": "PKG_JDBC"
+															},
+															"source": {
+																"$ref": "PKG_JDBC"
+															},
+															"target": {
+																"$ref": "PKG_PERSISTENZA"
+															},
+															"visibility": "public",
+															"name": ""
+														},
+														{
+															"_type": "UMLDependency",
+															"_id": "ARCH_DEP_jdbc_dominio",
+															"_parent": {
+																"$ref": "PKG_JDBC"
+															},
+															"source": {
+																"$ref": "PKG_JDBC"
+															},
+															"target": {
+																"$ref": "PKG_DOMINIO"
+															},
+															"visibility": "public",
+															"name": ""
 														}
 													],
-													"documentation": "Implementazioni JDBC dei repository sul database embedded H2."
+													"documentation": "Implementazioni JDBC dei repository sul database embedded H2; GestoreDatabase (Singleton) gestisce la connessione e lo schema."
 												},
 												{
 													"_type": "UMLInterface",
@@ -11046,9 +11574,24 @@
 															]
 														}
 													]
+												},
+												{
+													"_type": "UMLDependency",
+													"_id": "ARCH_DEP_persistenza_dominio",
+													"_parent": {
+														"$ref": "PKG_PERSISTENZA"
+													},
+													"source": {
+														"$ref": "PKG_PERSISTENZA"
+													},
+													"target": {
+														"$ref": "PKG_DOMINIO"
+													},
+													"visibility": "public",
+													"name": ""
 												}
 											],
-											"documentation": "Interfacce dei repository (pattern DAO/Repository): i servizi non conoscono JDBC."
+											"documentation": "Interfacce Repository (DAO): cosa si salva e si cerca, senza dettagli SQL."
 										},
 										{
 											"_type": "UMLPackage",
@@ -11236,7 +11779,7 @@
 													]
 												}
 											],
-											"documentation": "Lettura dei parametri PER.1-PER.12 dal file di configurazione."
+											"documentation": "Lettura dei parametri PER dal file ul360.properties."
 										},
 										{
 											"_type": "UMLClass",
@@ -11305,6 +11848,66 @@
 														"$ref": "CLS_ControlloAutomaticoService"
 													},
 													"visibility": "public"
+												},
+												{
+													"_type": "UMLDependency",
+													"_id": "ARCH_DEP_App_gui",
+													"_parent": {
+														"$ref": "CLS_App"
+													},
+													"source": {
+														"$ref": "CLS_App"
+													},
+													"target": {
+														"$ref": "PKG_GUI"
+													},
+													"visibility": "public",
+													"name": ""
+												},
+												{
+													"_type": "UMLDependency",
+													"_id": "ARCH_DEP_App_servizi",
+													"_parent": {
+														"$ref": "CLS_App"
+													},
+													"source": {
+														"$ref": "CLS_App"
+													},
+													"target": {
+														"$ref": "PKG_SERVIZI"
+													},
+													"visibility": "public",
+													"name": ""
+												},
+												{
+													"_type": "UMLDependency",
+													"_id": "ARCH_DEP_App_jdbc",
+													"_parent": {
+														"$ref": "CLS_App"
+													},
+													"source": {
+														"$ref": "CLS_App"
+													},
+													"target": {
+														"$ref": "PKG_JDBC"
+													},
+													"visibility": "public",
+													"name": ""
+												},
+												{
+													"_type": "UMLDependency",
+													"_id": "ARCH_DEP_App_config",
+													"_parent": {
+														"$ref": "CLS_App"
+													},
+													"source": {
+														"$ref": "CLS_App"
+													},
+													"target": {
+														"$ref": "PKG_CONFIG"
+													},
+													"visibility": "public",
+													"name": ""
 												}
 											],
 											"documentation": "Punto di avvio dell'applicazione.",
