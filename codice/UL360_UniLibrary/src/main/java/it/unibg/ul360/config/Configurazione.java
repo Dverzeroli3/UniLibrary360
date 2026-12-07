@@ -27,3 +27,5 @@ public class Configurazione {
         throw new UnsupportedOperationException("Da implementare");
     }
 }
+
+//TEST CONNESSIONE GITHUB
