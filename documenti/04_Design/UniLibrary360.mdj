@@ -11950,6 +11950,5238 @@
 							]
 						}
 					]
+				},
+				{
+					"_type": "UMLActivity",
+					"_id": "ACT_Restituzione",
+					"_parent": {
+						"$ref": "UL360_MODEL_DESIGN"
+					},
+					"name": "Registrare restituzione",
+					"documentation": "UC18 con le estensioni UC19-UC22 (PRE.4, COP.3, SAN.2, SAN.3, PRN.3, FUN.5, AFF.1). Realizzata da PrestitoService.registraRestituzione(), SanzioneService e PrenotazioneService.assegnaOppureRendiDisponibile().",
+					"visibility": "public",
+					"ownedElements": [
+						{
+							"_type": "UMLActivityDiagram",
+							"_id": "ACT_Restituzione_DIAG",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "6 - Activity: Registrare restituzione (UC18)",
+							"visible": true,
+							"defaultDiagram": false,
+							"ownedViews": [
+								{
+									"_type": "UMLSwimlaneView",
+									"_id": "ACT_Restituzione_P0_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_P0"
+									},
+									"left": 20,
+									"top": 40,
+									"width": 360,
+									"height": 1540,
+									"isVertical": true
+								},
+								{
+									"_type": "UMLSwimlaneView",
+									"_id": "ACT_Restituzione_P1_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_P1"
+									},
+									"left": 380,
+									"top": 40,
+									"width": 810,
+									"height": 1540,
+									"isVertical": true
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_Restituzione_N_i0_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_i0"
+									},
+									"left": 190,
+									"top": 80,
+									"width": 20,
+									"height": 20,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_Restituzione_N_a1_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_a1"
+									},
+									"left": 85,
+									"top": 126,
+									"width": 230,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_Restituzione_N_a2_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_a2"
+									},
+									"left": 415,
+									"top": 126,
+									"width": 230,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_Restituzione_N_d1_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_d1"
+									},
+									"left": 515,
+									"top": 215,
+									"width": 30,
+									"height": 30,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_Restituzione_N_a3_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_a3"
+									},
+									"left": 685,
+									"top": 206,
+									"width": 230,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_Restituzione_N_f0_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_f0"
+									},
+									"left": 787,
+									"top": 287,
+									"width": 26,
+									"height": 26,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_Restituzione_N_a4_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_a4"
+									},
+									"left": 415,
+									"top": 286,
+									"width": 230,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_Restituzione_N_a5_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_a5"
+									},
+									"left": 85,
+									"top": 286,
+									"width": 230,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_Restituzione_N_d2_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_d2"
+									},
+									"left": 185,
+									"top": 375,
+									"width": 30,
+									"height": 30,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_Restituzione_N_a6_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_a6"
+									},
+									"left": 85,
+									"top": 446,
+									"width": 230,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_Restituzione_N_m1_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_m1"
+									},
+									"left": 185,
+									"top": 535,
+									"width": 30,
+									"height": 30,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_Restituzione_N_a7_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_a7"
+									},
+									"left": 85,
+									"top": 596,
+									"width": 230,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_Restituzione_N_a8_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_a8"
+									},
+									"left": 415,
+									"top": 596,
+									"width": 230,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_Restituzione_N_d3_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_d3"
+									},
+									"left": 515,
+									"top": 685,
+									"width": 30,
+									"height": 30,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_Restituzione_N_a9_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_a9"
+									},
+									"left": 685,
+									"top": 676,
+									"width": 230,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_Restituzione_N_m2_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_m2"
+									},
+									"left": 515,
+									"top": 775,
+									"width": 30,
+									"height": 30,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_Restituzione_N_d4_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_d4"
+									},
+									"left": 515,
+									"top": 855,
+									"width": 30,
+									"height": 30,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_Restituzione_N_a10_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_a10"
+									},
+									"left": 415,
+									"top": 926,
+									"width": 230,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_Restituzione_N_a11_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_a11"
+									},
+									"left": 415,
+									"top": 1006,
+									"width": 230,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_Restituzione_N_d5_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_d5"
+									},
+									"left": 785,
+									"top": 855,
+									"width": 30,
+									"height": 30,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_Restituzione_N_a12_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_a12"
+									},
+									"left": 700,
+									"top": 926,
+									"width": 200,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_Restituzione_N_a13_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_a13"
+									},
+									"left": 950,
+									"top": 926,
+									"width": 220,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_Restituzione_N_a14_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_a14"
+									},
+									"left": 950,
+									"top": 1006,
+									"width": 220,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_Restituzione_N_m4_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_m4"
+									},
+									"left": 785,
+									"top": 1095,
+									"width": 30,
+									"height": 30,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_Restituzione_N_m3_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_m3"
+									},
+									"left": 515,
+									"top": 1155,
+									"width": 30,
+									"height": 30,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_Restituzione_N_a15_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_a15"
+									},
+									"left": 415,
+									"top": 1216,
+									"width": 230,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_Restituzione_N_a16_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_a16"
+									},
+									"left": 415,
+									"top": 1286,
+									"width": 230,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_Restituzione_N_d6_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_d6"
+									},
+									"left": 515,
+									"top": 1375,
+									"width": 30,
+									"height": 30,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_Restituzione_N_a17_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_a17"
+									},
+									"left": 685,
+									"top": 1366,
+									"width": 230,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_Restituzione_N_m5_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_m5"
+									},
+									"left": 515,
+									"top": 1455,
+									"width": 30,
+									"height": 30,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_Restituzione_N_a18_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_a18"
+									},
+									"left": 85,
+									"top": 1446,
+									"width": 230,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_Restituzione_N_f1_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_N_f1"
+									},
+									"left": 187,
+									"top": 1537,
+									"width": 26,
+									"height": 26,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F00_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F00"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_i0_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_a1_V"
+									},
+									"lineStyle": 1,
+									"points": "200:100;200:126"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F01_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F01"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_a1_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_a2_V"
+									},
+									"lineStyle": 1,
+									"points": "315:150;415:150"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F02_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F02"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_a2_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_d1_V"
+									},
+									"lineStyle": 1,
+									"points": "530:174;530:215"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F03_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F03"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_d1_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_a3_V"
+									},
+									"lineStyle": 1,
+									"points": "545:230;685:230"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F04_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F04"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_a3_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_f0_V"
+									},
+									"lineStyle": 1,
+									"points": "800:254;800:287"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F05_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F05"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_d1_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_a4_V"
+									},
+									"lineStyle": 1,
+									"points": "530:245;530:286"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F06_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F06"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_a4_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_a5_V"
+									},
+									"lineStyle": 1,
+									"points": "415:310;315:310"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F07_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F07"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_a5_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_d2_V"
+									},
+									"lineStyle": 1,
+									"points": "200:334;200:375"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F08_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F08"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_d2_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_a6_V"
+									},
+									"lineStyle": 1,
+									"points": "200:405;200:446"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F09_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F09"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_a6_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_m1_V"
+									},
+									"lineStyle": 1,
+									"points": "200:494;200:535"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F10_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F10"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_d2_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_m1_V"
+									},
+									"lineStyle": 1,
+									"points": "185:390;60:390;60:550;185:550"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F11_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F11"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_m1_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_a7_V"
+									},
+									"lineStyle": 1,
+									"points": "200:565;200:596"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F12_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F12"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_a7_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_a8_V"
+									},
+									"lineStyle": 1,
+									"points": "315:620;415:620"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F13_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F13"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_a8_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_d3_V"
+									},
+									"lineStyle": 1,
+									"points": "530:644;530:685"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F14_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F14"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_d3_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_a9_V"
+									},
+									"lineStyle": 1,
+									"points": "545:700;685:700"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F15_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F15"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_a9_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_m2_V"
+									},
+									"lineStyle": 1,
+									"points": "800:724;800:790;545:790"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F16_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F16"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_d3_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_m2_V"
+									},
+									"lineStyle": 1,
+									"points": "530:715;530:775"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F17_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F17"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_m2_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_d4_V"
+									},
+									"lineStyle": 1,
+									"points": "530:805;530:855"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F18_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F18"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_d4_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_a10_V"
+									},
+									"lineStyle": 1,
+									"points": "530:885;530:926"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F19_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F19"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_a10_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_a11_V"
+									},
+									"lineStyle": 1,
+									"points": "530:974;530:1006"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F20_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F20"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_a11_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_m3_V"
+									},
+									"lineStyle": 1,
+									"points": "530:1054;530:1155"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F21_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F21"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_d4_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_d5_V"
+									},
+									"lineStyle": 1,
+									"points": "545:870;785:870"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F22_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F22"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_d5_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_a12_V"
+									},
+									"lineStyle": 1,
+									"points": "800:885;800:926"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F23_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F23"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_a12_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_m4_V"
+									},
+									"lineStyle": 1,
+									"points": "800:974;800:1095"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F24_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F24"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_d5_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_a13_V"
+									},
+									"lineStyle": 1,
+									"points": "815:870;1060:870;1060:926"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F25_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F25"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_a13_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_a14_V"
+									},
+									"lineStyle": 1,
+									"points": "1060:974;1060:1006"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F26_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F26"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_a14_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_m4_V"
+									},
+									"lineStyle": 1,
+									"points": "1060:1054;1060:1110;815:1110"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F27_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F27"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_m4_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_m3_V"
+									},
+									"lineStyle": 1,
+									"points": "800:1125;800:1170;545:1170"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F28_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F28"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_m3_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_a15_V"
+									},
+									"lineStyle": 1,
+									"points": "530:1185;530:1216"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F29_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F29"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_a15_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_a16_V"
+									},
+									"lineStyle": 1,
+									"points": "530:1264;530:1286"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F30_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F30"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_a16_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_d6_V"
+									},
+									"lineStyle": 1,
+									"points": "530:1334;530:1375"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F31_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F31"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_d6_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_a17_V"
+									},
+									"lineStyle": 1,
+									"points": "545:1390;685:1390"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F32_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F32"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_a17_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_m5_V"
+									},
+									"lineStyle": 1,
+									"points": "800:1414;800:1470;545:1470"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F33_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F33"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_d6_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_m5_V"
+									},
+									"lineStyle": 1,
+									"points": "530:1405;530:1455"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F34_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F34"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_m5_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_a18_V"
+									},
+									"lineStyle": 1,
+									"points": "515:1470;315:1470"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_Restituzione_F35_V",
+									"_parent": {
+										"$ref": "ACT_Restituzione_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_Restituzione_F35"
+									},
+									"tail": {
+										"$ref": "ACT_Restituzione_N_a18_V"
+									},
+									"head": {
+										"$ref": "ACT_Restituzione_N_f1_V"
+									},
+									"lineStyle": 1,
+									"points": "200:1494;200:1537"
+								}
+							]
+						}
+					],
+					"nodes": [
+						{
+							"_type": "UMLInitialNode",
+							"_id": "ACT_Restituzione_N_i0",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_Restituzione_N_a1",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "Inserire il numero di inventario della copia",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_Restituzione_N_a2",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "Cercare il prestito aperto della copia (In corso o Scaduto)",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLDecisionNode",
+							"_id": "ACT_Restituzione_N_d1",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_Restituzione_N_a3",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "Segnalare che la copia non ha prestiti aperti",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLActivityFinalNode",
+							"_id": "ACT_Restituzione_N_f0",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_Restituzione_N_a4",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "Mostrare prestito, utente e data di scadenza",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_Restituzione_N_a5",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "Controllare lo stato fisico della copia",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLDecisionNode",
+							"_id": "ACT_Restituzione_N_d2",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_Restituzione_N_a6",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "Confermare o modificare l'importo proposto per il danno (PER.9)",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLMergeNode",
+							"_id": "ACT_Restituzione_N_m1",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_Restituzione_N_a7",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "Confermare la restituzione",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_Restituzione_N_a8",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "Chiudere il prestito (data di restituzione = oggi)",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLDecisionNode",
+							"_id": "ACT_Restituzione_N_d3",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_Restituzione_N_a9",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "Applicare la sanzione per ritardo: giorni di ritardo x PER.7, al massimo PER.8",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLMergeNode",
+							"_id": "ACT_Restituzione_N_m2",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLDecisionNode",
+							"_id": "ACT_Restituzione_N_d4",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_Restituzione_N_a10",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "Applicare la sanzione per danneggiamento",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_Restituzione_N_a11",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "Portare la copia in DANNEGGIATA",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLDecisionNode",
+							"_id": "ACT_Restituzione_N_d5",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_Restituzione_N_a12",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "Portare la copia in DISPONIBILE",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_Restituzione_N_a13",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "Assegnare la copia al primo in coda (copia ASSEGNATA)",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_Restituzione_N_a14",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "Prenotazione in COPIA ASSEGNATA, termine di ritiro = oggi + PER.6",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLMergeNode",
+							"_id": "ACT_Restituzione_N_m4",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLMergeNode",
+							"_id": "ACT_Restituzione_N_m3",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_Restituzione_N_a15",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "Ricalcolare il blocco dell'utente (FUN.5)",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_Restituzione_N_a16",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "Salvare tutte le modifiche in un'unica transazione",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLDecisionNode",
+							"_id": "ACT_Restituzione_N_d6",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_Restituzione_N_a17",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "Annullare l'intera operazione (rollback, AFF.1)",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLMergeNode",
+							"_id": "ACT_Restituzione_N_m5",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_Restituzione_N_a18",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "Leggere l'esito della restituzione",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLActivityFinalNode",
+							"_id": "ACT_Restituzione_N_f1",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "",
+							"visibility": "public"
+						}
+					],
+					"edges": [
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F00",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_i0"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_a1"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F01",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_a1"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_a2"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F02",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_a2"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_d1"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F03",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_d1"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_a3"
+							},
+							"visibility": "public",
+							"name": "",
+							"guard": "nessun prestito aperto"
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F04",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_a3"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_f0"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F05",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_d1"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_a4"
+							},
+							"visibility": "public",
+							"name": "",
+							"guard": "prestito trovato"
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F06",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_a4"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_a5"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F07",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_a5"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_d2"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F08",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_d2"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_a6"
+							},
+							"visibility": "public",
+							"name": "",
+							"guard": "copia danneggiata"
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F09",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_a6"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_m1"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F10",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_d2"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_m1"
+							},
+							"visibility": "public",
+							"name": "",
+							"guard": "copia integra"
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F11",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_m1"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_a7"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F12",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_a7"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_a8"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F13",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_a8"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_d3"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F14",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_d3"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_a9"
+							},
+							"visibility": "public",
+							"name": "",
+							"guard": "restituzione in ritardo"
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F15",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_a9"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_m2"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F16",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_d3"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_m2"
+							},
+							"visibility": "public",
+							"name": "",
+							"guard": "in tempo"
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F17",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_m2"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_d4"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F18",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_d4"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_a10"
+							},
+							"visibility": "public",
+							"name": "",
+							"guard": "copia danneggiata"
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F19",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_a10"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_a11"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F20",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_a11"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_m3"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F21",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_d4"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_d5"
+							},
+							"visibility": "public",
+							"name": "",
+							"guard": "copia integra"
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F22",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_d5"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_a12"
+							},
+							"visibility": "public",
+							"name": "",
+							"guard": "coda vuota"
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F23",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_a12"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_m4"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F24",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_d5"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_a13"
+							},
+							"visibility": "public",
+							"name": "",
+							"guard": "coda non vuota"
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F25",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_a13"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_a14"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F26",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_a14"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_m4"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F27",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_m4"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_m3"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F28",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_m3"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_a15"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F29",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_a15"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_a16"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F30",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_a16"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_d6"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F31",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_d6"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_a17"
+							},
+							"visibility": "public",
+							"name": "",
+							"guard": "errore del database"
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F32",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_a17"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_m5"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F33",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_d6"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_m5"
+							},
+							"visibility": "public",
+							"name": "",
+							"guard": "salvataggio riuscito"
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F34",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_m5"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_a18"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_Restituzione_F35",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"source": {
+								"$ref": "ACT_Restituzione_N_a18"
+							},
+							"target": {
+								"$ref": "ACT_Restituzione_N_f1"
+							},
+							"visibility": "public",
+							"name": ""
+						}
+					],
+					"groups": [
+						{
+							"_type": "UMLActivityPartition",
+							"_id": "ACT_Restituzione_P0",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "Bibliotecario",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLActivityPartition",
+							"_id": "ACT_Restituzione_P1",
+							"_parent": {
+								"$ref": "ACT_Restituzione"
+							},
+							"name": "Sistema",
+							"visibility": "public"
+						}
+					]
+				},
+				{
+					"_type": "UMLActivity",
+					"_id": "ACT_ControlloAutomatico",
+					"_parent": {
+						"$ref": "UL360_MODEL_DESIGN"
+					},
+					"name": "Controllo automatico",
+					"documentation": "Controllo all'avvio e poi ogni PER.10 ore (TMR.1-TMR.3, FUN.5, PRN.4). Realizzato da ControlloAutomaticoService.eseguiControllo(), PrestitoService.rilevaPrestitiScaduti() e PrenotazioneService.annullaPrenotazioniScadute().",
+					"visibility": "public",
+					"ownedElements": [
+						{
+							"_type": "UMLActivityDiagram",
+							"_id": "ACT_ControlloAutomatico_DIAG",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "7 - Activity: Controllo automatico (UC24, UC25)",
+							"visible": true,
+							"defaultDiagram": false,
+							"ownedViews": [
+								{
+									"_type": "UMLSwimlaneView",
+									"_id": "ACT_ControlloAutomatico_P0_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_P0"
+									},
+									"left": 20,
+									"top": 40,
+									"width": 340,
+									"height": 1260,
+									"isVertical": true
+								},
+								{
+									"_type": "UMLSwimlaneView",
+									"_id": "ACT_ControlloAutomatico_P1_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_P1"
+									},
+									"left": 360,
+									"top": 40,
+									"width": 340,
+									"height": 1260,
+									"isVertical": true
+								},
+								{
+									"_type": "UMLSwimlaneView",
+									"_id": "ACT_ControlloAutomatico_P2_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_P2"
+									},
+									"left": 700,
+									"top": 40,
+									"width": 540,
+									"height": 1260,
+									"isVertical": true
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_ControlloAutomatico_N_i0_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_N_i0"
+									},
+									"left": 180,
+									"top": 80,
+									"width": 20,
+									"height": 20,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_ControlloAutomatico_N_a1_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_N_a1"
+									},
+									"left": 80,
+									"top": 126,
+									"width": 220,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_ControlloAutomatico_N_d1_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_N_d1"
+									},
+									"left": 175,
+									"top": 215,
+									"width": 30,
+									"height": 30,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_ControlloAutomatico_N_a2_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_N_a2"
+									},
+									"left": 415,
+									"top": 206,
+									"width": 230,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_ControlloAutomatico_N_mP_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_N_mP"
+									},
+									"left": 515,
+									"top": 295,
+									"width": 30,
+									"height": 30,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_ControlloAutomatico_N_d2_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_N_d2"
+									},
+									"left": 515,
+									"top": 365,
+									"width": 30,
+									"height": 30,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_ControlloAutomatico_N_a3_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_N_a3"
+									},
+									"left": 415,
+									"top": 436,
+									"width": 230,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_ControlloAutomatico_N_a4_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_N_a4"
+									},
+									"left": 415,
+									"top": 506,
+									"width": 230,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_ControlloAutomatico_N_a5_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_N_a5"
+									},
+									"left": 725,
+									"top": 356,
+									"width": 270,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_ControlloAutomatico_N_mN_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_N_mN"
+									},
+									"left": 845,
+									"top": 445,
+									"width": 30,
+									"height": 30,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_ControlloAutomatico_N_d3_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_N_d3"
+									},
+									"left": 845,
+									"top": 515,
+									"width": 30,
+									"height": 30,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_ControlloAutomatico_N_a6_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_N_a6"
+									},
+									"left": 745,
+									"top": 586,
+									"width": 230,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_ControlloAutomatico_N_d4_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_N_d4"
+									},
+									"left": 845,
+									"top": 675,
+									"width": 30,
+									"height": 30,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_ControlloAutomatico_N_a7_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_N_a7"
+									},
+									"left": 745,
+									"top": 746,
+									"width": 230,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_ControlloAutomatico_N_a8_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_N_a8"
+									},
+									"left": 995,
+									"top": 666,
+									"width": 230,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_ControlloAutomatico_N_m6_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_N_m6"
+									},
+									"left": 845,
+									"top": 835,
+									"width": 30,
+									"height": 30,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_ControlloAutomatico_N_a9_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_N_a9"
+									},
+									"left": 80,
+									"top": 936,
+									"width": 220,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_ControlloAutomatico_N_mW_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_N_mW"
+									},
+									"left": 175,
+									"top": 1025,
+									"width": 30,
+									"height": 30,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLActionView",
+									"_id": "ACT_ControlloAutomatico_N_a10_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_N_a10"
+									},
+									"left": 80,
+									"top": 1086,
+									"width": 220,
+									"height": 48,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_ControlloAutomatico_N_d5_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_N_d5"
+									},
+									"left": 175,
+									"top": 1175,
+									"width": 30,
+									"height": 30,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlNodeView",
+									"_id": "ACT_ControlloAutomatico_N_f1_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_N_f1"
+									},
+									"left": 177,
+									"top": 1257,
+									"width": 26,
+									"height": 26,
+									"autoResize": false
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F00_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F00"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_i0_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_a1_V"
+									},
+									"lineStyle": 1,
+									"points": "190:100;190:126"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F01_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F01"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_a1_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_d1_V"
+									},
+									"lineStyle": 1,
+									"points": "190:174;190:215"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F02_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F02"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_d1_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_a2_V"
+									},
+									"lineStyle": 1,
+									"points": "205:230;415:230"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F03_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F03"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_d1_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_mW_V"
+									},
+									"lineStyle": 1,
+									"points": "175:230;60:230;60:1040;175:1040"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F04_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F04"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_a2_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_mP_V"
+									},
+									"lineStyle": 1,
+									"points": "530:254;530:295"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F05_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F05"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_mP_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_d2_V"
+									},
+									"lineStyle": 1,
+									"points": "530:325;530:365"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F06_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F06"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_d2_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_a3_V"
+									},
+									"lineStyle": 1,
+									"points": "530:395;530:436"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F07_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F07"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_a3_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_a4_V"
+									},
+									"lineStyle": 1,
+									"points": "530:484;530:506"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F08_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F08"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_a4_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_mP_V"
+									},
+									"lineStyle": 1,
+									"points": "415:530;400:530;400:310;515:310"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F09_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F09"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_d2_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_a5_V"
+									},
+									"lineStyle": 1,
+									"points": "545:380;725:380"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F10_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F10"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_a5_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_mN_V"
+									},
+									"lineStyle": 1,
+									"points": "860:404;860:445"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F11_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F11"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_mN_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_d3_V"
+									},
+									"lineStyle": 1,
+									"points": "860:475;860:515"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F12_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F12"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_d3_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_a6_V"
+									},
+									"lineStyle": 1,
+									"points": "860:545;860:586"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F13_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F13"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_a6_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_d4_V"
+									},
+									"lineStyle": 1,
+									"points": "860:634;860:675"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F14_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F14"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_d4_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_a7_V"
+									},
+									"lineStyle": 1,
+									"points": "860:705;860:746"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F15_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F15"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_a7_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_m6_V"
+									},
+									"lineStyle": 1,
+									"points": "860:794;860:835"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F16_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F16"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_d4_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_a8_V"
+									},
+									"lineStyle": 1,
+									"points": "875:690;995:690"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F17_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F17"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_a8_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_m6_V"
+									},
+									"lineStyle": 1,
+									"points": "1110:714;1110:850;875:850"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F18_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F18"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_m6_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_mN_V"
+									},
+									"lineStyle": 1,
+									"points": "860:865;860:880;730:880;730:460;845:460"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F19_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F19"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_d3_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_a9_V"
+									},
+									"lineStyle": 1,
+									"points": "875:530;1220:530;1220:960;300:960"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F20_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F20"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_a9_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_mW_V"
+									},
+									"lineStyle": 1,
+									"points": "190:984;190:1025"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F21_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F21"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_mW_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_a10_V"
+									},
+									"lineStyle": 1,
+									"points": "190:1055;190:1086"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F22_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F22"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_a10_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_d5_V"
+									},
+									"lineStyle": 1,
+									"points": "190:1134;190:1175"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F23_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F23"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_d5_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_f1_V"
+									},
+									"lineStyle": 1,
+									"points": "190:1205;190:1257"
+								},
+								{
+									"_type": "UMLControlFlowView",
+									"_id": "ACT_ControlloAutomatico_F24_V",
+									"_parent": {
+										"$ref": "ACT_ControlloAutomatico_DIAG"
+									},
+									"model": {
+										"$ref": "ACT_ControlloAutomatico_F24"
+									},
+									"tail": {
+										"$ref": "ACT_ControlloAutomatico_N_d5_V"
+									},
+									"head": {
+										"$ref": "ACT_ControlloAutomatico_N_a1_V"
+									},
+									"lineStyle": 1,
+									"points": "175:1190;35:1190;35:150;80:150"
+								}
+							]
+						}
+					],
+					"nodes": [
+						{
+							"_type": "UMLInitialNode",
+							"_id": "ACT_ControlloAutomatico_N_i0",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_ControlloAutomatico_N_a1",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "Avviare il controllo automatico",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLDecisionNode",
+							"_id": "ACT_ControlloAutomatico_N_d1",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_ControlloAutomatico_N_a2",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "Selezionare i prestiti IN CORSO con scadenza passata",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLMergeNode",
+							"_id": "ACT_ControlloAutomatico_N_mP",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLDecisionNode",
+							"_id": "ACT_ControlloAutomatico_N_d2",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_ControlloAutomatico_N_a3",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "Portare il prestito in SCADUTO",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_ControlloAutomatico_N_a4",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "Bloccare l'utente (FUN.5)",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_ControlloAutomatico_N_a5",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "Selezionare le prenotazioni COPIA ASSEGNATA con termine di ritiro passato",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLMergeNode",
+							"_id": "ACT_ControlloAutomatico_N_mN",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLDecisionNode",
+							"_id": "ACT_ControlloAutomatico_N_d3",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_ControlloAutomatico_N_a6",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "Portare la prenotazione in DECADUTA",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLDecisionNode",
+							"_id": "ACT_ControlloAutomatico_N_d4",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_ControlloAutomatico_N_a7",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "Portare la copia in DISPONIBILE",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_ControlloAutomatico_N_a8",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "Assegnare la copia al successivo in coda (termine = oggi + PER.6)",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLMergeNode",
+							"_id": "ACT_ControlloAutomatico_N_m6",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_ControlloAutomatico_N_a9",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "Scrivere l'esito nel log e la data dell'ultimo controllo",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLMergeNode",
+							"_id": "ACT_ControlloAutomatico_N_mW",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLAction",
+							"_id": "ACT_ControlloAutomatico_N_a10",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "Attendere PER.10 ore",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLDecisionNode",
+							"_id": "ACT_ControlloAutomatico_N_d5",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLActivityFinalNode",
+							"_id": "ACT_ControlloAutomatico_N_f1",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "",
+							"visibility": "public"
+						}
+					],
+					"edges": [
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F00",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_i0"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_a1"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F01",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_a1"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_d1"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F02",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_d1"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_a2"
+							},
+							"visibility": "public",
+							"name": "",
+							"guard": "non ancora eseguito oggi"
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F03",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_d1"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_mW"
+							},
+							"visibility": "public",
+							"name": "",
+							"guard": "già eseguito oggi"
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F04",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_a2"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_mP"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F05",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_mP"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_d2"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F06",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_d2"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_a3"
+							},
+							"visibility": "public",
+							"name": "",
+							"guard": "altri prestiti"
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F07",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_a3"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_a4"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F08",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_a4"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_mP"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F09",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_d2"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_a5"
+							},
+							"visibility": "public",
+							"name": "",
+							"guard": "nessun altro prestito"
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F10",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_a5"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_mN"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F11",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_mN"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_d3"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F12",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_d3"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_a6"
+							},
+							"visibility": "public",
+							"name": "",
+							"guard": "altre prenotazioni"
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F13",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_a6"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_d4"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F14",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_d4"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_a7"
+							},
+							"visibility": "public",
+							"name": "",
+							"guard": "coda vuota"
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F15",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_a7"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_m6"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F16",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_d4"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_a8"
+							},
+							"visibility": "public",
+							"name": "",
+							"guard": "altri in coda"
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F17",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_a8"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_m6"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F18",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_m6"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_mN"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F19",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_d3"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_a9"
+							},
+							"visibility": "public",
+							"name": "",
+							"guard": "nessun'altra prenotazione"
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F20",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_a9"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_mW"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F21",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_mW"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_a10"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F22",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_a10"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_d5"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F23",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_d5"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_f1"
+							},
+							"visibility": "public",
+							"name": "",
+							"guard": "applicazione chiusa"
+						},
+						{
+							"_type": "UMLControlFlow",
+							"_id": "ACT_ControlloAutomatico_F24",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"source": {
+								"$ref": "ACT_ControlloAutomatico_N_d5"
+							},
+							"target": {
+								"$ref": "ACT_ControlloAutomatico_N_a1"
+							},
+							"visibility": "public",
+							"name": "",
+							"guard": "applicazione in esecuzione"
+						}
+					],
+					"groups": [
+						{
+							"_type": "UMLActivityPartition",
+							"_id": "ACT_ControlloAutomatico_P0",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "Timer di sistema (ControlloAutomaticoService)",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLActivityPartition",
+							"_id": "ACT_ControlloAutomatico_P1",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "PrestitoService",
+							"visibility": "public"
+						},
+						{
+							"_type": "UMLActivityPartition",
+							"_id": "ACT_ControlloAutomatico_P2",
+							"_parent": {
+								"$ref": "ACT_ControlloAutomatico"
+							},
+							"name": "PrenotazioneService",
+							"visibility": "public"
+						}
+					]
+				}
+			]
+		},
+		{
+			"_type": "UMLModel",
+			"_id": "CMP_MODEL",
+			"_parent": {
+				"$ref": "UL360_PROJECT"
+			},
+			"name": "Vista dei componenti",
+			"documentation": "Seconda vista architetturale (Documento 4, issue #19): componenti a run-time e interfacce fornite/richieste.",
+			"visibility": "public",
+			"ownedElements": [
+				{
+					"_type": "UMLComponentDiagram",
+					"_id": "CMP_DIAG",
+					"_parent": {
+						"$ref": "CMP_MODEL"
+					},
+					"name": "5 - Component Diagram (vista a componenti)",
+					"visible": true,
+					"defaultDiagram": false,
+					"ownedViews": [
+						{
+							"_type": "UMLComponentView",
+							"_id": "CMP_V_gui",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_C_gui"
+							},
+							"left": 180,
+							"top": 40,
+							"width": 870,
+							"height": 80,
+							"autoResize": false,
+							"suppressAttributes": true,
+							"suppressOperations": true
+						},
+						{
+							"_type": "UMLComponentView",
+							"_id": "CMP_V_srv",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_C_srv"
+							},
+							"left": 180,
+							"top": 290,
+							"width": 870,
+							"height": 80,
+							"autoResize": false,
+							"suppressAttributes": true,
+							"suppressOperations": true
+						},
+						{
+							"_type": "UMLComponentView",
+							"_id": "CMP_V_per",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_C_per"
+							},
+							"left": 180,
+							"top": 530,
+							"width": 870,
+							"height": 80,
+							"autoResize": false,
+							"suppressAttributes": true,
+							"suppressOperations": true
+						},
+						{
+							"_type": "UMLComponentView",
+							"_id": "CMP_V_h2",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_C_h2"
+							},
+							"left": 465,
+							"top": 770,
+							"width": 300,
+							"height": 70,
+							"autoResize": false,
+							"suppressAttributes": true,
+							"suppressOperations": true
+						},
+						{
+							"_type": "UMLComponentView",
+							"_id": "CMP_V_dom",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_C_dom"
+							},
+							"left": 20,
+							"top": 290,
+							"width": 130,
+							"height": 80,
+							"autoResize": false,
+							"suppressAttributes": true,
+							"suppressOperations": true
+						},
+						{
+							"_type": "UMLComponentView",
+							"_id": "CMP_V_cfg",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_C_cfg"
+							},
+							"left": 1110,
+							"top": 280,
+							"width": 180,
+							"height": 70,
+							"autoResize": false,
+							"suppressAttributes": true,
+							"suppressOperations": true
+						},
+						{
+							"_type": "UMLComponentView",
+							"_id": "CMP_V_log",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_C_log"
+							},
+							"left": 1110,
+							"top": 520,
+							"width": 180,
+							"height": 70,
+							"autoResize": false,
+							"suppressAttributes": true,
+							"suppressOperations": true
+						},
+						{
+							"_type": "UMLInterfaceView",
+							"_id": "CMP_V_I_aut",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_I_aut"
+							},
+							"left": 210,
+							"top": 195,
+							"width": 20,
+							"height": 20,
+							"autoResize": false,
+							"stereotypeDisplay": "icon",
+							"suppressAttributes": true,
+							"suppressOperations": true
+						},
+						{
+							"_type": "UMLInterfaceView",
+							"_id": "CMP_V_I_cat",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_I_cat"
+							},
+							"left": 350,
+							"top": 195,
+							"width": 20,
+							"height": 20,
+							"autoResize": false,
+							"stereotypeDisplay": "icon",
+							"suppressAttributes": true,
+							"suppressOperations": true
+						},
+						{
+							"_type": "UMLInterfaceView",
+							"_id": "CMP_V_I_ute",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_I_ute"
+							},
+							"left": 490,
+							"top": 195,
+							"width": 20,
+							"height": 20,
+							"autoResize": false,
+							"stereotypeDisplay": "icon",
+							"suppressAttributes": true,
+							"suppressOperations": true
+						},
+						{
+							"_type": "UMLInterfaceView",
+							"_id": "CMP_V_I_san",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_I_san"
+							},
+							"left": 630,
+							"top": 195,
+							"width": 20,
+							"height": 20,
+							"autoResize": false,
+							"stereotypeDisplay": "icon",
+							"suppressAttributes": true,
+							"suppressOperations": true
+						},
+						{
+							"_type": "UMLInterfaceView",
+							"_id": "CMP_V_I_pre",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_I_pre"
+							},
+							"left": 770,
+							"top": 195,
+							"width": 20,
+							"height": 20,
+							"autoResize": false,
+							"stereotypeDisplay": "icon",
+							"suppressAttributes": true,
+							"suppressOperations": true
+						},
+						{
+							"_type": "UMLInterfaceView",
+							"_id": "CMP_V_I_prn",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_I_prn"
+							},
+							"left": 910,
+							"top": 195,
+							"width": 20,
+							"height": 20,
+							"autoResize": false,
+							"stereotypeDisplay": "icon",
+							"suppressAttributes": true,
+							"suppressOperations": true
+						},
+						{
+							"_type": "UMLInterfaceView",
+							"_id": "CMP_V_I_jdbc",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_I_jdbc"
+							},
+							"left": 605,
+							"top": 680,
+							"width": 20,
+							"height": 20,
+							"autoResize": false,
+							"stereotypeDisplay": "icon",
+							"suppressAttributes": true,
+							"suppressOperations": true
+						},
+						{
+							"_type": "UMLInterfaceView",
+							"_id": "CMP_V_I_par",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_I_par"
+							},
+							"left": 1070,
+							"top": 305,
+							"width": 20,
+							"height": 20,
+							"autoResize": false,
+							"stereotypeDisplay": "icon",
+							"suppressAttributes": true,
+							"suppressOperations": true
+						},
+						{
+							"_type": "UMLInterfaceView",
+							"_id": "CMP_V_I_logger",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_I_logger"
+							},
+							"left": 1070,
+							"top": 545,
+							"width": 20,
+							"height": 20,
+							"autoResize": false,
+							"stereotypeDisplay": "icon",
+							"suppressAttributes": true,
+							"suppressOperations": true
+						},
+						{
+							"_type": "UMLInterfaceView",
+							"_id": "CMP_V_I_rVolume",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "INT_VolumeRepository"
+							},
+							"left": 210,
+							"top": 440,
+							"width": 20,
+							"height": 20,
+							"autoResize": false,
+							"stereotypeDisplay": "icon",
+							"suppressAttributes": true,
+							"suppressOperations": true
+						},
+						{
+							"_type": "UMLInterfaceView",
+							"_id": "CMP_V_I_rCopia",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "INT_CopiaRepository"
+							},
+							"left": 350,
+							"top": 440,
+							"width": 20,
+							"height": 20,
+							"autoResize": false,
+							"stereotypeDisplay": "icon",
+							"suppressAttributes": true,
+							"suppressOperations": true
+						},
+						{
+							"_type": "UMLInterfaceView",
+							"_id": "CMP_V_I_rUtente",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "INT_UtenteRepository"
+							},
+							"left": 490,
+							"top": 440,
+							"width": 20,
+							"height": 20,
+							"autoResize": false,
+							"stereotypeDisplay": "icon",
+							"suppressAttributes": true,
+							"suppressOperations": true
+						},
+						{
+							"_type": "UMLInterfaceView",
+							"_id": "CMP_V_I_rSanzione",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "INT_SanzioneRepository"
+							},
+							"left": 630,
+							"top": 440,
+							"width": 20,
+							"height": 20,
+							"autoResize": false,
+							"stereotypeDisplay": "icon",
+							"suppressAttributes": true,
+							"suppressOperations": true
+						},
+						{
+							"_type": "UMLInterfaceView",
+							"_id": "CMP_V_I_rPrestito",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "INT_PrestitoRepository"
+							},
+							"left": 770,
+							"top": 440,
+							"width": 20,
+							"height": 20,
+							"autoResize": false,
+							"stereotypeDisplay": "icon",
+							"suppressAttributes": true,
+							"suppressOperations": true
+						},
+						{
+							"_type": "UMLInterfaceView",
+							"_id": "CMP_V_I_rPrenotazione",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "INT_PrenotazioneRepository"
+							},
+							"left": 910,
+							"top": 440,
+							"width": 20,
+							"height": 20,
+							"autoResize": false,
+							"stereotypeDisplay": "icon",
+							"suppressAttributes": true,
+							"suppressOperations": true
+						},
+						{
+							"_type": "UMLInterfaceRealizationView",
+							"_id": "CMP_V_CMP_P_srv_aut",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_P_srv_aut"
+							},
+							"tail": {
+								"$ref": "CMP_V_srv"
+							},
+							"head": {
+								"$ref": "CMP_V_I_aut"
+							},
+							"lineStyle": 1,
+							"points": "220:290;220:214"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "CMP_V_CMP_R_gui_aut",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_R_gui_aut"
+							},
+							"tail": {
+								"$ref": "CMP_V_gui"
+							},
+							"head": {
+								"$ref": "CMP_V_I_aut"
+							},
+							"lineStyle": 1,
+							"points": "220:120;220:191"
+						},
+						{
+							"_type": "UMLInterfaceRealizationView",
+							"_id": "CMP_V_CMP_P_srv_cat",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_P_srv_cat"
+							},
+							"tail": {
+								"$ref": "CMP_V_srv"
+							},
+							"head": {
+								"$ref": "CMP_V_I_cat"
+							},
+							"lineStyle": 1,
+							"points": "360:290;360:214"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "CMP_V_CMP_R_gui_cat",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_R_gui_cat"
+							},
+							"tail": {
+								"$ref": "CMP_V_gui"
+							},
+							"head": {
+								"$ref": "CMP_V_I_cat"
+							},
+							"lineStyle": 1,
+							"points": "360:120;360:191"
+						},
+						{
+							"_type": "UMLInterfaceRealizationView",
+							"_id": "CMP_V_CMP_P_srv_ute",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_P_srv_ute"
+							},
+							"tail": {
+								"$ref": "CMP_V_srv"
+							},
+							"head": {
+								"$ref": "CMP_V_I_ute"
+							},
+							"lineStyle": 1,
+							"points": "500:290;500:214"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "CMP_V_CMP_R_gui_ute",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_R_gui_ute"
+							},
+							"tail": {
+								"$ref": "CMP_V_gui"
+							},
+							"head": {
+								"$ref": "CMP_V_I_ute"
+							},
+							"lineStyle": 1,
+							"points": "500:120;500:191"
+						},
+						{
+							"_type": "UMLInterfaceRealizationView",
+							"_id": "CMP_V_CMP_P_srv_san",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_P_srv_san"
+							},
+							"tail": {
+								"$ref": "CMP_V_srv"
+							},
+							"head": {
+								"$ref": "CMP_V_I_san"
+							},
+							"lineStyle": 1,
+							"points": "640:290;640:214"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "CMP_V_CMP_R_gui_san",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_R_gui_san"
+							},
+							"tail": {
+								"$ref": "CMP_V_gui"
+							},
+							"head": {
+								"$ref": "CMP_V_I_san"
+							},
+							"lineStyle": 1,
+							"points": "640:120;640:191"
+						},
+						{
+							"_type": "UMLInterfaceRealizationView",
+							"_id": "CMP_V_CMP_P_srv_pre",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_P_srv_pre"
+							},
+							"tail": {
+								"$ref": "CMP_V_srv"
+							},
+							"head": {
+								"$ref": "CMP_V_I_pre"
+							},
+							"lineStyle": 1,
+							"points": "780:290;780:214"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "CMP_V_CMP_R_gui_pre",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_R_gui_pre"
+							},
+							"tail": {
+								"$ref": "CMP_V_gui"
+							},
+							"head": {
+								"$ref": "CMP_V_I_pre"
+							},
+							"lineStyle": 1,
+							"points": "780:120;780:191"
+						},
+						{
+							"_type": "UMLInterfaceRealizationView",
+							"_id": "CMP_V_CMP_P_srv_prn",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_P_srv_prn"
+							},
+							"tail": {
+								"$ref": "CMP_V_srv"
+							},
+							"head": {
+								"$ref": "CMP_V_I_prn"
+							},
+							"lineStyle": 1,
+							"points": "920:290;920:214"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "CMP_V_CMP_R_gui_prn",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_R_gui_prn"
+							},
+							"tail": {
+								"$ref": "CMP_V_gui"
+							},
+							"head": {
+								"$ref": "CMP_V_I_prn"
+							},
+							"lineStyle": 1,
+							"points": "920:120;920:191"
+						},
+						{
+							"_type": "UMLInterfaceRealizationView",
+							"_id": "CMP_V_CMP_P_per_rVolume",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_P_per_rVolume"
+							},
+							"tail": {
+								"$ref": "CMP_V_per"
+							},
+							"head": {
+								"$ref": "CMP_V_I_rVolume"
+							},
+							"lineStyle": 1,
+							"points": "220:530;220:459"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "CMP_V_CMP_R_srv_rVolume",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_R_srv_rVolume"
+							},
+							"tail": {
+								"$ref": "CMP_V_srv"
+							},
+							"head": {
+								"$ref": "CMP_V_I_rVolume"
+							},
+							"lineStyle": 1,
+							"points": "220:370;220:436"
+						},
+						{
+							"_type": "UMLInterfaceRealizationView",
+							"_id": "CMP_V_CMP_P_per_rCopia",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_P_per_rCopia"
+							},
+							"tail": {
+								"$ref": "CMP_V_per"
+							},
+							"head": {
+								"$ref": "CMP_V_I_rCopia"
+							},
+							"lineStyle": 1,
+							"points": "360:530;360:459"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "CMP_V_CMP_R_srv_rCopia",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_R_srv_rCopia"
+							},
+							"tail": {
+								"$ref": "CMP_V_srv"
+							},
+							"head": {
+								"$ref": "CMP_V_I_rCopia"
+							},
+							"lineStyle": 1,
+							"points": "360:370;360:436"
+						},
+						{
+							"_type": "UMLInterfaceRealizationView",
+							"_id": "CMP_V_CMP_P_per_rUtente",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_P_per_rUtente"
+							},
+							"tail": {
+								"$ref": "CMP_V_per"
+							},
+							"head": {
+								"$ref": "CMP_V_I_rUtente"
+							},
+							"lineStyle": 1,
+							"points": "500:530;500:459"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "CMP_V_CMP_R_srv_rUtente",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_R_srv_rUtente"
+							},
+							"tail": {
+								"$ref": "CMP_V_srv"
+							},
+							"head": {
+								"$ref": "CMP_V_I_rUtente"
+							},
+							"lineStyle": 1,
+							"points": "500:370;500:436"
+						},
+						{
+							"_type": "UMLInterfaceRealizationView",
+							"_id": "CMP_V_CMP_P_per_rSanzione",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_P_per_rSanzione"
+							},
+							"tail": {
+								"$ref": "CMP_V_per"
+							},
+							"head": {
+								"$ref": "CMP_V_I_rSanzione"
+							},
+							"lineStyle": 1,
+							"points": "640:530;640:459"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "CMP_V_CMP_R_srv_rSanzione",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_R_srv_rSanzione"
+							},
+							"tail": {
+								"$ref": "CMP_V_srv"
+							},
+							"head": {
+								"$ref": "CMP_V_I_rSanzione"
+							},
+							"lineStyle": 1,
+							"points": "640:370;640:436"
+						},
+						{
+							"_type": "UMLInterfaceRealizationView",
+							"_id": "CMP_V_CMP_P_per_rPrestito",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_P_per_rPrestito"
+							},
+							"tail": {
+								"$ref": "CMP_V_per"
+							},
+							"head": {
+								"$ref": "CMP_V_I_rPrestito"
+							},
+							"lineStyle": 1,
+							"points": "780:530;780:459"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "CMP_V_CMP_R_srv_rPrestito",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_R_srv_rPrestito"
+							},
+							"tail": {
+								"$ref": "CMP_V_srv"
+							},
+							"head": {
+								"$ref": "CMP_V_I_rPrestito"
+							},
+							"lineStyle": 1,
+							"points": "780:370;780:436"
+						},
+						{
+							"_type": "UMLInterfaceRealizationView",
+							"_id": "CMP_V_CMP_P_per_rPrenotazione",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_P_per_rPrenotazione"
+							},
+							"tail": {
+								"$ref": "CMP_V_per"
+							},
+							"head": {
+								"$ref": "CMP_V_I_rPrenotazione"
+							},
+							"lineStyle": 1,
+							"points": "920:530;920:459"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "CMP_V_CMP_R_srv_rPrenotazione",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_R_srv_rPrenotazione"
+							},
+							"tail": {
+								"$ref": "CMP_V_srv"
+							},
+							"head": {
+								"$ref": "CMP_V_I_rPrenotazione"
+							},
+							"lineStyle": 1,
+							"points": "920:370;920:436"
+						},
+						{
+							"_type": "UMLInterfaceRealizationView",
+							"_id": "CMP_V_CMP_P_h2_jdbc",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_P_h2_jdbc"
+							},
+							"tail": {
+								"$ref": "CMP_V_h2"
+							},
+							"head": {
+								"$ref": "CMP_V_I_jdbc"
+							},
+							"lineStyle": 1,
+							"points": "615:770;615:699"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "CMP_V_CMP_R_per_jdbc",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_R_per_jdbc"
+							},
+							"tail": {
+								"$ref": "CMP_V_per"
+							},
+							"head": {
+								"$ref": "CMP_V_I_jdbc"
+							},
+							"lineStyle": 1,
+							"points": "615:610;615:676"
+						},
+						{
+							"_type": "UMLInterfaceRealizationView",
+							"_id": "CMP_V_CMP_P_cfg_par",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_P_cfg_par"
+							},
+							"tail": {
+								"$ref": "CMP_V_cfg"
+							},
+							"head": {
+								"$ref": "CMP_V_I_par"
+							},
+							"lineStyle": 1,
+							"points": "1110:315;1089:315"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "CMP_V_CMP_R_srv_par",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_R_srv_par"
+							},
+							"tail": {
+								"$ref": "CMP_V_srv"
+							},
+							"head": {
+								"$ref": "CMP_V_I_par"
+							},
+							"lineStyle": 1,
+							"points": "1050:315;1066:315"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "CMP_V_CMP_R_dom_par",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_R_dom_par"
+							},
+							"tail": {
+								"$ref": "CMP_V_dom"
+							},
+							"head": {
+								"$ref": "CMP_V_I_par"
+							},
+							"lineStyle": 1,
+							"points": "55:290;55:18;1080:18;1080:301"
+						},
+						{
+							"_type": "UMLInterfaceRealizationView",
+							"_id": "CMP_V_CMP_P_log_logger",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_P_log_logger"
+							},
+							"tail": {
+								"$ref": "CMP_V_log"
+							},
+							"head": {
+								"$ref": "CMP_V_I_logger"
+							},
+							"lineStyle": 1,
+							"points": "1110:555;1089:555"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "CMP_V_CMP_R_per_logger",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_R_per_logger"
+							},
+							"tail": {
+								"$ref": "CMP_V_per"
+							},
+							"head": {
+								"$ref": "CMP_V_I_logger"
+							},
+							"lineStyle": 1,
+							"points": "1050:555;1066:555"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "CMP_V_CMP_R_srv_logger",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_R_srv_logger"
+							},
+							"tail": {
+								"$ref": "CMP_V_srv"
+							},
+							"head": {
+								"$ref": "CMP_V_I_logger"
+							},
+							"lineStyle": 1,
+							"points": "1050:352;1080:352;1080:541"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "CMP_V_CMP_U_gui_dom",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_U_gui_dom"
+							},
+							"tail": {
+								"$ref": "CMP_V_gui"
+							},
+							"head": {
+								"$ref": "CMP_V_dom"
+							},
+							"lineStyle": 1,
+							"points": "180:80;85:80;85:290"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "CMP_V_CMP_U_srv_dom",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_U_srv_dom"
+							},
+							"tail": {
+								"$ref": "CMP_V_srv"
+							},
+							"head": {
+								"$ref": "CMP_V_dom"
+							},
+							"lineStyle": 1,
+							"points": "180:330;150:330"
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "CMP_V_CMP_U_per_dom",
+							"_parent": {
+								"$ref": "CMP_DIAG"
+							},
+							"model": {
+								"$ref": "CMP_U_per_dom"
+							},
+							"tail": {
+								"$ref": "CMP_V_per"
+							},
+							"head": {
+								"$ref": "CMP_V_dom"
+							},
+							"lineStyle": 1,
+							"points": "180:570;85:570;85:370"
+						}
+					]
+				},
+				{
+					"_type": "UMLComponent",
+					"_id": "CMP_C_gui",
+					"_parent": {
+						"$ref": "CMP_MODEL"
+					},
+					"name": "Interfaccia utente Swing",
+					"documentation": "Package it.unibg.ul360.gui: FinestraPrincipale e pannelli per ruolo (VIN.5, GUI Swing).",
+					"visibility": "public",
+					"ownedElements": [
+						{
+							"_type": "UMLDependency",
+							"_id": "CMP_R_gui_aut",
+							"_parent": {
+								"$ref": "CMP_C_gui"
+							},
+							"source": {
+								"$ref": "CMP_C_gui"
+							},
+							"target": {
+								"$ref": "CMP_I_aut"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLDependency",
+							"_id": "CMP_R_gui_cat",
+							"_parent": {
+								"$ref": "CMP_C_gui"
+							},
+							"source": {
+								"$ref": "CMP_C_gui"
+							},
+							"target": {
+								"$ref": "CMP_I_cat"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLDependency",
+							"_id": "CMP_R_gui_ute",
+							"_parent": {
+								"$ref": "CMP_C_gui"
+							},
+							"source": {
+								"$ref": "CMP_C_gui"
+							},
+							"target": {
+								"$ref": "CMP_I_ute"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLDependency",
+							"_id": "CMP_R_gui_san",
+							"_parent": {
+								"$ref": "CMP_C_gui"
+							},
+							"source": {
+								"$ref": "CMP_C_gui"
+							},
+							"target": {
+								"$ref": "CMP_I_san"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLDependency",
+							"_id": "CMP_R_gui_pre",
+							"_parent": {
+								"$ref": "CMP_C_gui"
+							},
+							"source": {
+								"$ref": "CMP_C_gui"
+							},
+							"target": {
+								"$ref": "CMP_I_pre"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLDependency",
+							"_id": "CMP_R_gui_prn",
+							"_parent": {
+								"$ref": "CMP_C_gui"
+							},
+							"source": {
+								"$ref": "CMP_C_gui"
+							},
+							"target": {
+								"$ref": "CMP_I_prn"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLDependency",
+							"_id": "CMP_U_gui_dom",
+							"_parent": {
+								"$ref": "CMP_C_gui"
+							},
+							"source": {
+								"$ref": "CMP_C_gui"
+							},
+							"target": {
+								"$ref": "CMP_C_dom"
+							},
+							"stereotype": "use",
+							"visibility": "public",
+							"name": ""
+						}
+					]
+				},
+				{
+					"_type": "UMLComponent",
+					"_id": "CMP_C_srv",
+					"_parent": {
+						"$ref": "CMP_MODEL"
+					},
+					"name": "Servizi applicativi",
+					"documentation": "Package it.unibg.ul360.servizi: i sette *Service, compreso ControlloAutomaticoService avviato da un timer (UC24, UC25).",
+					"visibility": "public",
+					"ownedElements": [
+						{
+							"_type": "UMLInterfaceRealization",
+							"_id": "CMP_P_srv_aut",
+							"_parent": {
+								"$ref": "CMP_C_srv"
+							},
+							"source": {
+								"$ref": "CMP_C_srv"
+							},
+							"target": {
+								"$ref": "CMP_I_aut"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLInterfaceRealization",
+							"_id": "CMP_P_srv_cat",
+							"_parent": {
+								"$ref": "CMP_C_srv"
+							},
+							"source": {
+								"$ref": "CMP_C_srv"
+							},
+							"target": {
+								"$ref": "CMP_I_cat"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLInterfaceRealization",
+							"_id": "CMP_P_srv_ute",
+							"_parent": {
+								"$ref": "CMP_C_srv"
+							},
+							"source": {
+								"$ref": "CMP_C_srv"
+							},
+							"target": {
+								"$ref": "CMP_I_ute"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLInterfaceRealization",
+							"_id": "CMP_P_srv_san",
+							"_parent": {
+								"$ref": "CMP_C_srv"
+							},
+							"source": {
+								"$ref": "CMP_C_srv"
+							},
+							"target": {
+								"$ref": "CMP_I_san"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLInterfaceRealization",
+							"_id": "CMP_P_srv_pre",
+							"_parent": {
+								"$ref": "CMP_C_srv"
+							},
+							"source": {
+								"$ref": "CMP_C_srv"
+							},
+							"target": {
+								"$ref": "CMP_I_pre"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLInterfaceRealization",
+							"_id": "CMP_P_srv_prn",
+							"_parent": {
+								"$ref": "CMP_C_srv"
+							},
+							"source": {
+								"$ref": "CMP_C_srv"
+							},
+							"target": {
+								"$ref": "CMP_I_prn"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLDependency",
+							"_id": "CMP_R_srv_rVolume",
+							"_parent": {
+								"$ref": "CMP_C_srv"
+							},
+							"source": {
+								"$ref": "CMP_C_srv"
+							},
+							"target": {
+								"$ref": "INT_VolumeRepository"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLDependency",
+							"_id": "CMP_R_srv_rCopia",
+							"_parent": {
+								"$ref": "CMP_C_srv"
+							},
+							"source": {
+								"$ref": "CMP_C_srv"
+							},
+							"target": {
+								"$ref": "INT_CopiaRepository"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLDependency",
+							"_id": "CMP_R_srv_rUtente",
+							"_parent": {
+								"$ref": "CMP_C_srv"
+							},
+							"source": {
+								"$ref": "CMP_C_srv"
+							},
+							"target": {
+								"$ref": "INT_UtenteRepository"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLDependency",
+							"_id": "CMP_R_srv_rSanzione",
+							"_parent": {
+								"$ref": "CMP_C_srv"
+							},
+							"source": {
+								"$ref": "CMP_C_srv"
+							},
+							"target": {
+								"$ref": "INT_SanzioneRepository"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLDependency",
+							"_id": "CMP_R_srv_rPrestito",
+							"_parent": {
+								"$ref": "CMP_C_srv"
+							},
+							"source": {
+								"$ref": "CMP_C_srv"
+							},
+							"target": {
+								"$ref": "INT_PrestitoRepository"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLDependency",
+							"_id": "CMP_R_srv_rPrenotazione",
+							"_parent": {
+								"$ref": "CMP_C_srv"
+							},
+							"source": {
+								"$ref": "CMP_C_srv"
+							},
+							"target": {
+								"$ref": "INT_PrenotazioneRepository"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLDependency",
+							"_id": "CMP_R_srv_par",
+							"_parent": {
+								"$ref": "CMP_C_srv"
+							},
+							"source": {
+								"$ref": "CMP_C_srv"
+							},
+							"target": {
+								"$ref": "CMP_I_par"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLDependency",
+							"_id": "CMP_R_srv_logger",
+							"_parent": {
+								"$ref": "CMP_C_srv"
+							},
+							"source": {
+								"$ref": "CMP_C_srv"
+							},
+							"target": {
+								"$ref": "CMP_I_logger"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLDependency",
+							"_id": "CMP_U_srv_dom",
+							"_parent": {
+								"$ref": "CMP_C_srv"
+							},
+							"source": {
+								"$ref": "CMP_C_srv"
+							},
+							"target": {
+								"$ref": "CMP_C_dom"
+							},
+							"stereotype": "use",
+							"visibility": "public",
+							"name": ""
+						}
+					]
+				},
+				{
+					"_type": "UMLComponent",
+					"_id": "CMP_C_per",
+					"_parent": {
+						"$ref": "CMP_MODEL"
+					},
+					"name": "Persistenza JDBC",
+					"documentation": "Package it.unibg.ul360.persistenza.jdbc: sei *RepositoryJdbc e GestoreDatabase (Singleton).",
+					"visibility": "public",
+					"ownedElements": [
+						{
+							"_type": "UMLInterfaceRealization",
+							"_id": "CMP_P_per_rVolume",
+							"_parent": {
+								"$ref": "CMP_C_per"
+							},
+							"source": {
+								"$ref": "CMP_C_per"
+							},
+							"target": {
+								"$ref": "INT_VolumeRepository"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLInterfaceRealization",
+							"_id": "CMP_P_per_rCopia",
+							"_parent": {
+								"$ref": "CMP_C_per"
+							},
+							"source": {
+								"$ref": "CMP_C_per"
+							},
+							"target": {
+								"$ref": "INT_CopiaRepository"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLInterfaceRealization",
+							"_id": "CMP_P_per_rUtente",
+							"_parent": {
+								"$ref": "CMP_C_per"
+							},
+							"source": {
+								"$ref": "CMP_C_per"
+							},
+							"target": {
+								"$ref": "INT_UtenteRepository"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLInterfaceRealization",
+							"_id": "CMP_P_per_rSanzione",
+							"_parent": {
+								"$ref": "CMP_C_per"
+							},
+							"source": {
+								"$ref": "CMP_C_per"
+							},
+							"target": {
+								"$ref": "INT_SanzioneRepository"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLInterfaceRealization",
+							"_id": "CMP_P_per_rPrestito",
+							"_parent": {
+								"$ref": "CMP_C_per"
+							},
+							"source": {
+								"$ref": "CMP_C_per"
+							},
+							"target": {
+								"$ref": "INT_PrestitoRepository"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLInterfaceRealization",
+							"_id": "CMP_P_per_rPrenotazione",
+							"_parent": {
+								"$ref": "CMP_C_per"
+							},
+							"source": {
+								"$ref": "CMP_C_per"
+							},
+							"target": {
+								"$ref": "INT_PrenotazioneRepository"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLDependency",
+							"_id": "CMP_R_per_jdbc",
+							"_parent": {
+								"$ref": "CMP_C_per"
+							},
+							"source": {
+								"$ref": "CMP_C_per"
+							},
+							"target": {
+								"$ref": "CMP_I_jdbc"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLDependency",
+							"_id": "CMP_R_per_logger",
+							"_parent": {
+								"$ref": "CMP_C_per"
+							},
+							"source": {
+								"$ref": "CMP_C_per"
+							},
+							"target": {
+								"$ref": "CMP_I_logger"
+							},
+							"visibility": "public",
+							"name": ""
+						},
+						{
+							"_type": "UMLDependency",
+							"_id": "CMP_U_per_dom",
+							"_parent": {
+								"$ref": "CMP_C_per"
+							},
+							"source": {
+								"$ref": "CMP_C_per"
+							},
+							"target": {
+								"$ref": "CMP_C_dom"
+							},
+							"stereotype": "use",
+							"visibility": "public",
+							"name": ""
+						}
+					]
+				},
+				{
+					"_type": "UMLComponent",
+					"_id": "CMP_C_h2",
+					"_parent": {
+						"$ref": "CMP_MODEL"
+					},
+					"name": "Database H2 (embedded)",
+					"documentation": "Motore H2 nella stessa JVM; file ./data/ul360.mv.db (FUN.4).",
+					"visibility": "public",
+					"ownedElements": [
+						{
+							"_type": "UMLInterfaceRealization",
+							"_id": "CMP_P_h2_jdbc",
+							"_parent": {
+								"$ref": "CMP_C_h2"
+							},
+							"source": {
+								"$ref": "CMP_C_h2"
+							},
+							"target": {
+								"$ref": "CMP_I_jdbc"
+							},
+							"visibility": "public",
+							"name": ""
+						}
+					]
+				},
+				{
+					"_type": "UMLComponent",
+					"_id": "CMP_C_dom",
+					"_parent": {
+						"$ref": "CMP_MODEL"
+					},
+					"name": "Dominio",
+					"documentation": "Package it.unibg.ul360.dominio e dominio.politica: entita', stati, Strategy PoliticaPrestito.",
+					"visibility": "public",
+					"ownedElements": [
+						{
+							"_type": "UMLDependency",
+							"_id": "CMP_R_dom_par",
+							"_parent": {
+								"$ref": "CMP_C_dom"
+							},
+							"source": {
+								"$ref": "CMP_C_dom"
+							},
+							"target": {
+								"$ref": "CMP_I_par"
+							},
+							"visibility": "public",
+							"name": ""
+						}
+					]
+				},
+				{
+					"_type": "UMLComponent",
+					"_id": "CMP_C_cfg",
+					"_parent": {
+						"$ref": "CMP_MODEL"
+					},
+					"name": "Configurazione",
+					"documentation": "Package it.unibg.ul360.config: legge ul360.properties (PER.1-PER.12).",
+					"visibility": "public",
+					"ownedElements": [
+						{
+							"_type": "UMLInterfaceRealization",
+							"_id": "CMP_P_cfg_par",
+							"_parent": {
+								"$ref": "CMP_C_cfg"
+							},
+							"source": {
+								"$ref": "CMP_C_cfg"
+							},
+							"target": {
+								"$ref": "CMP_I_par"
+							},
+							"visibility": "public",
+							"name": ""
+						}
+					]
+				},
+				{
+					"_type": "UMLComponent",
+					"_id": "CMP_C_log",
+					"_parent": {
+						"$ref": "CMP_MODEL"
+					},
+					"name": "Logging Log4j2",
+					"documentation": "Libreria Log4j2, configurata da src/main/resources/log4j2.xml.",
+					"visibility": "public",
+					"ownedElements": [
+						{
+							"_type": "UMLInterfaceRealization",
+							"_id": "CMP_P_log_logger",
+							"_parent": {
+								"$ref": "CMP_C_log"
+							},
+							"source": {
+								"$ref": "CMP_C_log"
+							},
+							"target": {
+								"$ref": "CMP_I_logger"
+							},
+							"visibility": "public",
+							"name": ""
+						}
+					]
+				},
+				{
+					"_type": "UMLInterface",
+					"_id": "CMP_I_aut",
+					"_parent": {
+						"$ref": "CMP_MODEL"
+					},
+					"name": "Autenticazione",
+					"documentation": "Operazioni pubbliche di AutenticazioneService (UC01).",
+					"visibility": "public"
+				},
+				{
+					"_type": "UMLInterface",
+					"_id": "CMP_I_cat",
+					"_parent": {
+						"$ref": "CMP_MODEL"
+					},
+					"name": "Catalogo",
+					"documentation": "Operazioni pubbliche di CatalogoService (UC02-UC04, UC13, UC14).",
+					"visibility": "public"
+				},
+				{
+					"_type": "UMLInterface",
+					"_id": "CMP_I_ute",
+					"_parent": {
+						"$ref": "CMP_MODEL"
+					},
+					"name": "Utenti",
+					"documentation": "Operazioni pubbliche di UtenteService (UC09, UC15).",
+					"visibility": "public"
+				},
+				{
+					"_type": "UMLInterface",
+					"_id": "CMP_I_san",
+					"_parent": {
+						"$ref": "CMP_MODEL"
+					},
+					"name": "Sanzioni",
+					"documentation": "Operazioni pubbliche di SanzioneService (UC12, UC20-UC23).",
+					"visibility": "public"
+				},
+				{
+					"_type": "UMLInterface",
+					"_id": "CMP_I_pre",
+					"_parent": {
+						"$ref": "CMP_MODEL"
+					},
+					"name": "Prestiti",
+					"documentation": "Operazioni pubbliche di PrestitoService (UC07, UC10, UC17, UC18).",
+					"visibility": "public"
+				},
+				{
+					"_type": "UMLInterface",
+					"_id": "CMP_I_prn",
+					"_parent": {
+						"$ref": "CMP_MODEL"
+					},
+					"name": "Prenotazioni",
+					"documentation": "Operazioni pubbliche di PrenotazioneService (UC05, UC06, UC11, UC16).",
+					"visibility": "public"
+				},
+				{
+					"_type": "UMLInterface",
+					"_id": "CMP_I_jdbc",
+					"_parent": {
+						"$ref": "CMP_MODEL"
+					},
+					"name": "JDBC (java.sql)",
+					"documentation": "API JDBC standard, fornita dal driver H2.",
+					"visibility": "public"
+				},
+				{
+					"_type": "UMLInterface",
+					"_id": "CMP_I_par",
+					"_parent": {
+						"$ref": "CMP_MODEL"
+					},
+					"name": "Parametri PER",
+					"documentation": "Metodi getIntero/getImporto di Configurazione.",
+					"visibility": "public"
+				},
+				{
+					"_type": "UMLInterface",
+					"_id": "CMP_I_logger",
+					"_parent": {
+						"$ref": "CMP_MODEL"
+					},
+					"name": "Logger",
+					"documentation": "API org.apache.logging.log4j.Logger.",
+					"visibility": "public"
 				}
 			]
 		}
