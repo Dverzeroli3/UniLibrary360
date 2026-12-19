@@ -16,24 +16,14 @@ import org.apache.logging.log4j.Logger;
 import org.h2.tools.RunScript;
 
 /**
- * Singleton: unica connessione al database embedded H2.
- * <p>
- * L'URL predefinito è {@code jdbc:h2:./data/ul360} (percorso relativo alla
- * cartella di avvio). I test possono usare un database in memoria impostando,
- * prima della prima chiamata a {@link #getIstanza()}, la proprietà di sistema
- * {@value #PROPRIETA_URL}, per esempio
- * {@code jdbc:h2:mem:test;DB_CLOSE_DELAY=-1}.
- * <p>
- * I repository JDBC non devono chiudere la connessione restituita da
- * {@link #getConnessione()}: chiudono solo i loro Statement e ResultSet.
- *
+ * Singleton: unica connessione al database H2. URL sostituibile con {@value #PROPRIETA_URL}.
+ * La connessione non va chiusa dai repository.
  * @author D. Verzeroli, L. Raineri, F. Raineri
  */
 public class GestoreDatabase {
 
-    /** Proprietà di sistema che sostituisce l'URL predefinito. */
     public static final String PROPRIETA_URL = "ul360.db.url";
-    /** Proprietà di sistema: "false" per non caricare i dati di esempio. */
+    /** "false" = niente dati di esempio */
     public static final String PROPRIETA_DATI_ESEMPIO = "ul360.db.datiEsempio";
 
     private static final String URL_PREDEFINITO = "jdbc:h2:./data/ul360";
@@ -43,17 +33,14 @@ public class GestoreDatabase {
 
     private static GestoreDatabase istanza;
 
-    /** jdbc:h2:./data/ul360 */
     private final String url;
 
     private Connection connessione;
 
-    /** Singleton: costruttore privato. */
     private GestoreDatabase() {
         url = System.getProperty(PROPRIETA_URL, URL_PREDEFINITO);
     }
 
-    /** Singleton */
     public static synchronized GestoreDatabase getIstanza() {
         if (istanza == null) {
             istanza = new GestoreDatabase();
@@ -61,7 +48,6 @@ public class GestoreDatabase {
         return istanza;
     }
 
-    /** Restituisce la connessione, aprendola se necessario. */
     public synchronized Connection getConnessione() throws SQLException {
         if (connessione == null || connessione.isClosed()) {
             connessione = DriverManager.getConnection(url, "sa", "");
@@ -70,12 +56,7 @@ public class GestoreDatabase {
         return connessione;
     }
 
-    /**
-     * Crea le tabelle se non esistono (FUN.4) eseguendo {@code db/schema.sql}.
-     * Al primo avvio, se non c'è nessun utente, carica anche
-     * {@code db/dati_esempio.sql}: senza un bibliotecario nessuno potrebbe
-     * accedere, perché non c'è un caso d'uso per crearne uno.
-     */
+    /** FUN.4: crea lo schema; dati di esempio solo se non ci sono utenti. */
     public void inizializzaSchema() throws SQLException {
         Connection conn = getConnessione();
         eseguiScript(conn, SCRIPT_SCHEMA);
@@ -86,7 +67,6 @@ public class GestoreDatabase {
         }
     }
 
-    /** Chiude la connessione (alla chiusura dell'applicazione). */
     public synchronized void chiudi() {
         if (connessione != null) {
             try {

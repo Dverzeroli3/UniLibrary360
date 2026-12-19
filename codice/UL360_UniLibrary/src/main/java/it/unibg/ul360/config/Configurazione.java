@@ -11,21 +11,16 @@ public class Configurazione {
 
     private Properties proprieta;
 
-    /** Legge il file ul360.properties (percorso relativo, nessun percorso assoluto) */
+    /** Legge ul360.properties (percorso relativo). */
     public static Configurazione carica(String percorso) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     public int getIntero(String chiave) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     public BigDecimal getImporto(String chiave) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 }
-
-//TEST CONNESSIONE GITHUB

@@ -1,7 +1,6 @@
 package it.unibg.ul360.dominio;
 
 /**
- * Studente
  * @author D. Verzeroli, L. Raineri, F. Raineri
  */
 public class Studente extends UtenteRegistrato {
@@ -12,7 +11,6 @@ public class Studente extends UtenteRegistrato {
 
     @Override
     public String getIdentificativo() {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 }

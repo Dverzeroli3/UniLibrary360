@@ -1,7 +1,7 @@
 package it.unibg.ul360.dominio;
 
 /**
- * Eccezione (extends RuntimeException) sollevata quando una regola di business o una transizione di stato non e' rispettata; la GUI ne mostra il messaggio.
+ * Violazione di una regola di business o di una transizione di stato.
  * @author D. Verzeroli, L. Raineri, F. Raineri
  */
 public class OperazioneNonConsentitaException extends RuntimeException {

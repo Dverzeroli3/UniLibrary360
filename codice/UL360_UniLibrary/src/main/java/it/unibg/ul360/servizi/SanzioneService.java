@@ -20,31 +20,26 @@ public class SanzioneService {
 
     /** UC21, SAN.2 */
     public Sanzione applicaSanzioneRitardo(Prestito prestito, LocalDate dataRestituzione) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     /** UC22, SAN.3 */
     public Sanzione applicaSanzioneDanneggiamento(Prestito prestito, BigDecimal importo) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     /** UC23, SAN.4 */
     public void registraPagamento(Long sanzioneId) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     /** UC12 */
     public List<Sanzione> getSanzioni(Long utenteId) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     /** SAN.2 */
     public BigDecimal calcolaImportoRitardo(int giorniRitardo) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 }

@@ -5,7 +5,6 @@ import it.unibg.ul360.dominio.Volume;
 import java.util.List;
 
 /**
- * VolumeRepository
  * @author D. Verzeroli, L. Raineri, F. Raineri
  */
 public interface VolumeRepository {

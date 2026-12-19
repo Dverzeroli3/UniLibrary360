@@ -5,7 +5,6 @@ import java.time.LocalDate;
 import java.util.List;
 
 /**
- * PrenotazioneRepository
  * @author D. Verzeroli, L. Raineri, F. Raineri
  */
 public interface PrenotazioneRepository {

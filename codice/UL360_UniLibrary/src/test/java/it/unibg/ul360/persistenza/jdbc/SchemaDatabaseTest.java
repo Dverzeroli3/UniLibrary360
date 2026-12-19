@@ -17,9 +17,7 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
 /**
- * Verifica di schema.sql, dati_esempio.sql e dei trigger H2 (issue #20) su un
- * database in memoria. Ogni test lavora in una transazione annullata alla fine.
- *
+ * Test di schema, dati di esempio e trigger su H2 in memoria (rollback dopo ogni test).
  * @author D. Verzeroli, L. Raineri, F. Raineri
  */
 class SchemaDatabaseTest {
@@ -46,7 +44,7 @@ class SchemaDatabaseTest {
         conn.setAutoCommit(true);
     }
 
-    // ------------------------------------------------------------ utilità ---
+    // utilità
 
     private long numero(String sql) throws SQLException {
         try (Statement st = conn.createStatement(); ResultSet rs = st.executeQuery(sql)) {
@@ -74,7 +72,7 @@ class SchemaDatabaseTest {
     private static final String ID_PRESTITO_INV = "(SELECT P.ID FROM PRESTITO P JOIN COPIA C ON C.ID = P.COPIA_ID "
             + "WHERE C.NUMERO_INVENTARIO = '%s')";
 
-    // ------------------------------------------------- schema e dati ---
+    // schema e dati
 
     @Test
     void schemaIdempotenteEDatiCaricatiUnaVolta() throws SQLException {
@@ -99,18 +97,18 @@ class SchemaDatabaseTest {
 
     @Test
     void datiEsempioCoerentiConLeMacchineAStati() throws SQLException {
-        // ogni copia IN_PRESTITO ha esattamente un prestito aperto, e viceversa
+        // IN_PRESTITO <-> un prestito aperto
         assertEquals(0, numero("SELECT COUNT(*) FROM COPIA C WHERE C.STATO = 'IN_PRESTITO' AND "
                 + "(SELECT COUNT(*) FROM PRESTITO P WHERE P.COPIA_ID = C.ID AND P.STATO <> 'CHIUSO') <> 1"));
         assertEquals(0, numero("SELECT COUNT(*) FROM PRESTITO P JOIN COPIA C ON C.ID = P.COPIA_ID "
                 + "WHERE P.STATO <> 'CHIUSO' AND C.STATO <> 'IN_PRESTITO'"));
-        // ogni copia ASSEGNATA ha una prenotazione COPIA_ASSEGNATA
+        // ASSEGNATA <-> COPIA_ASSEGNATA
         assertEquals(0, numero("SELECT COUNT(*) FROM COPIA C WHERE C.STATO = 'ASSEGNATA' AND NOT EXISTS "
                 + "(SELECT 1 FROM PRENOTAZIONE R WHERE R.COPIA_ID = C.ID AND R.STATO = 'COPIA_ASSEGNATA')"));
-        // un prestito in corso non e' scaduto, uno scaduto si'
+        // IN_CORSO non scaduto, SCADUTO scaduto
         assertEquals(0, numero("SELECT COUNT(*) FROM PRESTITO WHERE STATO = 'IN_CORSO' AND DATA_SCADENZA < CURRENT_DATE"));
         assertEquals(0, numero("SELECT COUNT(*) FROM PRESTITO WHERE STATO = 'SCADUTO' AND DATA_SCADENZA >= CURRENT_DATE"));
-        // PRN.1: chi e' in coda aspetta un volume senza copie disponibili
+        // PRN.1
         assertEquals(0, numero("SELECT COUNT(*) FROM PRENOTAZIONE R WHERE R.STATO = 'IN_CODA' AND EXISTS "
                 + "(SELECT 1 FROM COPIA C WHERE C.VOLUME_ID = R.VOLUME_ID AND C.STATO = 'DISPONIBILE')"));
     }
@@ -131,13 +129,13 @@ class SchemaDatabaseTest {
         }
     }
 
-    // ------------------------------------------------- vincoli ---
+    // vincoli
 
     @Test
     void emailEIdentificativoUnivoci() {
         assertRifiutato("INSERT INTO UTENTE (TIPO, NOME, COGNOME, EMAIL, PASSWORD_HASH, MATRICOLA) "
                 + "VALUES ('STUDENTE', 'X', 'Y', 'luca.bianchi@ul360.example', 'h', '1069999')");
-        // un codice docente uguale a una matricola esistente
+        // codice docente = matricola esistente
         assertRifiutato("INSERT INTO UTENTE (TIPO, NOME, COGNOME, EMAIL, PASSWORD_HASH, CODICE_DOCENTE) "
                 + "VALUES ('DOCENTE', 'X', 'Y', 'nuovo@ul360.example', 'h', '1065001')");
     }
@@ -207,7 +205,7 @@ class SchemaDatabaseTest {
         assertRifiutato("DELETE FROM VOLUME WHERE ISBN = '9780133943030'");
     }
 
-    // ------------------------------------------------- trigger ---
+    // trigger
 
     @Test
     void secondoPrestitoApertoSullaStessaCopiaRifiutato() {

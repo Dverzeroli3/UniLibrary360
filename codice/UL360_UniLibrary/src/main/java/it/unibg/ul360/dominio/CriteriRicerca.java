@@ -17,7 +17,6 @@ public class CriteriRicerca {
     private String argomento;
 
     public boolean isVuoto() {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 }

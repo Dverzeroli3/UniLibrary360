@@ -15,25 +15,21 @@ public class PrenotazioneRepositoryJdbc implements PrenotazioneRepository {
 
     @Override
     public void salva(Prenotazione prenotazione) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     @Override
     public Prenotazione trovaPerId(Long id) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     @Override
     public List<Prenotazione> trovaCodaPerVolume(Long volumeId) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     @Override
     public List<Prenotazione> trovaAssegnateConTermineScaduto(LocalDate oggi) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 }

@@ -19,18 +19,15 @@ public class ControlloAutomaticoService {
 
     /** Controllo all'avvio e poi ogni PER.10 ore (TMR.1) */
     public void avvia() {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     public void ferma() {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     /** UC24, UC25; idempotente nello stesso giorno */
     public void eseguiControllo(LocalDate oggi) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 }

@@ -14,19 +14,16 @@ public class SanzioneRepositoryJdbc implements SanzioneRepository {
 
     @Override
     public void salva(Sanzione sanzione) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     @Override
     public Sanzione trovaPerId(Long id) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     @Override
     public List<Sanzione> trovaPerUtente(Long utenteId) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 }

@@ -21,20 +21,16 @@ public class Sanzione {
 
     private StatoSanzione stato;
 
-    /** associazione "riceve" (1) */
     private UtenteRegistrato utente;
 
-    /** associazione "generata da" (1) */
     private Prestito prestito;
 
     /** SAN.4 */
     public void registraPagamento(LocalDate data) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     public boolean isDaPagare() {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 }

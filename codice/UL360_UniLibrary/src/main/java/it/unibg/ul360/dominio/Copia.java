@@ -14,23 +14,19 @@ public class Copia {
 
     private StatoCopia stato;
 
-    /** associazione "possiede" (1) */
     private Volume volume;
 
     public boolean isDisponibile() {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
-    /** COP.2: rifiuta le transizioni non previste (OperazioneNonConsentitaException) */
+    /** COP.2 */
     public void cambiaStato(StatoCopia nuovoStato) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     /** COP.4 */
     public boolean isDismettibile() {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 }

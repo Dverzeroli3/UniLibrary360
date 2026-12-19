@@ -5,7 +5,6 @@ import java.time.LocalDate;
 import java.util.List;
 
 /**
- * PrestitoRepository
  * @author D. Verzeroli, L. Raineri, F. Raineri
  */
 public interface PrestitoRepository {

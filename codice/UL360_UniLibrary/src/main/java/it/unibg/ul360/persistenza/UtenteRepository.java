@@ -5,7 +5,6 @@ import it.unibg.ul360.dominio.UtenteRegistrato;
 import java.util.List;
 
 /**
- * UtenteRepository
  * @author D. Verzeroli, L. Raineri, F. Raineri
  */
 public interface UtenteRepository {

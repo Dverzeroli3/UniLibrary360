@@ -28,37 +28,31 @@ public class PrenotazioneService {
 
     /** UC05, PRN.1 */
     public Prenotazione prenota(Long utenteId, Long volumeId) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     /** UC06, UC16, PRN.2 */
     public void annulla(Long prenotazioneId, String motivo) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     /** UC16 */
     public List<Prenotazione> getCoda(Long volumeId) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     /** UC11 */
     public int getPosizioneInCoda(Long prenotazioneId) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     /** UC19, COP.3, PRN.3, PRN.4 */
     public void assegnaOppureRendiDisponibile(Copia copia) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     /** UC25, TMR.3 */
     public int annullaPrenotazioniScadute(LocalDate oggi) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 }

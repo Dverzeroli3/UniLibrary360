@@ -25,24 +25,20 @@ public abstract class Utente {
 
     /** AUT.1 */
     public boolean verificaPassword(String password) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     /** AUT.2 */
     public void registraAccessoFallito(int maxTentativi, int minutiBlocco, LocalDateTime ora) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     public void azzeraTentativi() {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     /** AUT.2 */
     public boolean isAccessoBloccato(LocalDateTime ora) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 

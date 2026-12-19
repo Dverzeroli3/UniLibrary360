@@ -22,41 +22,33 @@ public class Prenotazione {
     /** PRN.2 */
     private String motivoAnnullamento;
 
-    /** associazione "richiede" (1) */
     private UtenteRegistrato utente;
 
-    /** associazione "coda" (1) */
     private Volume volume;
 
-    /** associazione "riserva" (0..1) */
     private Copia copiaAssegnata;
 
     /** PRN.3 */
     public void assegnaCopia(Copia copia, LocalDate termineRitiro) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     /** PRN.2 */
     public void annulla(String motivo) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     /** PRE.2 */
     public void soddisfa() {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     /** TMR.3 */
     public void decadi() {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     public boolean isAttiva() {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 }

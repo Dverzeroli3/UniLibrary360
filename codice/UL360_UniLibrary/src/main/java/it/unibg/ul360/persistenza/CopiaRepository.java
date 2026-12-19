@@ -4,7 +4,6 @@ import it.unibg.ul360.dominio.Copia;
 import java.util.List;
 
 /**
- * CopiaRepository
  * @author D. Verzeroli, L. Raineri, F. Raineri
  */
 public interface CopiaRepository {

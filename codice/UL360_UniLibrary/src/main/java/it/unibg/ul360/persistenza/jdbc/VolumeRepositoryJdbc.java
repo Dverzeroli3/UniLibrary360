@@ -15,25 +15,21 @@ public class VolumeRepositoryJdbc implements VolumeRepository {
 
     @Override
     public void salva(Volume volume) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     @Override
     public Volume trovaPerId(Long id) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     @Override
     public List<Volume> cerca(CriteriRicerca criteri) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     @Override
     public void elimina(Long id) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 }

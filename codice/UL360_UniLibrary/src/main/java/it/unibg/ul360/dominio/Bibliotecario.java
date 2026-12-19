@@ -10,7 +10,6 @@ public class Bibliotecario extends Utente {
 
     @Override
     public String getIdentificativo() {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 }

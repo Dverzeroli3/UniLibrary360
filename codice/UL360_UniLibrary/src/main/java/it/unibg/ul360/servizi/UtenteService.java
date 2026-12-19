@@ -18,36 +18,30 @@ public class UtenteService {
 
     /** UC15, AUT.3 */
     public void registraUtente(UtenteRegistrato utente, String passwordIniziale) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     /** UC15 */
     public void modificaUtente(UtenteRegistrato utente) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     /** UC15 */
     public void disattivaUtente(Long utenteId) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     /** UC15 */
     public void riattivaUtente(Long utenteId) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     public UtenteRegistrato cercaUtente(String identificativo) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     /** UC09, FUN.7 */
     public List<String> getAvvisi(UtenteRegistrato utente, LocalDate oggi) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 }

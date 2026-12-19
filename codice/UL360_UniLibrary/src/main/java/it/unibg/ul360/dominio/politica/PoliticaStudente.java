@@ -14,35 +14,30 @@ public class PoliticaStudente implements PoliticaPrestito {
     /** PER.1 */
     @Override
     public int getMaxPrestiti() {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     /** PER.3 */
     @Override
     public int getMaxRinnovi() {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     /** PER.5 */
     @Override
     public int getMaxPrenotazioni() {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     /** PER.2 */
     @Override
     public LocalDate calcolaScadenzaPrestito(LocalDate dataInizio) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     /** PER.4 */
     @Override
     public LocalDate calcolaScadenzaRinnovo(LocalDate scadenzaAttuale) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 }

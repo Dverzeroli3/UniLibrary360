@@ -14,25 +14,21 @@ public class CopiaRepositoryJdbc implements CopiaRepository {
 
     @Override
     public void salva(Copia copia) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     @Override
     public Copia trovaPerId(Long id) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     @Override
     public List<Copia> trovaPerVolume(Long volumeId) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     @Override
     public Copia trovaPerNumeroInventario(String numero) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 }

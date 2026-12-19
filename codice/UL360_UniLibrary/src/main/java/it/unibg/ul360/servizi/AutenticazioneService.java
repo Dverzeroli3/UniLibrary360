@@ -18,17 +18,14 @@ public class AutenticazioneService {
 
     /** UC01, AUT.1, AUT.2 */
     public Utente login(String identificativo, String password) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     public void logout() {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     public Utente getUtenteCorrente() {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 }

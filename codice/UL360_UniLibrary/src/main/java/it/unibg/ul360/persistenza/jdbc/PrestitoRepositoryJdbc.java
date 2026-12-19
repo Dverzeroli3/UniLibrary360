@@ -15,25 +15,21 @@ public class PrestitoRepositoryJdbc implements PrestitoRepository {
 
     @Override
     public void salva(Prestito prestito) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     @Override
     public Prestito trovaPerId(Long id) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     @Override
     public List<Prestito> trovaPerUtente(Long utenteId) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 
     @Override
     public List<Prestito> trovaInCorsoConScadenzaPrima(LocalDate data) {
-        // TODO M4
         throw new UnsupportedOperationException("Da implementare");
     }
 }
