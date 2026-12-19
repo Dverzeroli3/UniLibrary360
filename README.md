@@ -94,6 +94,7 @@ Il repository separa la documentazione dal codice sorgente:
 
 * **`README.md`**: presentazione del progetto, guida all'avvio e indice generale
 * **`LICENSE`**: licenza MIT
+* **`.gitignore`**: esclude i file generati (`target/`, `bin/`, `*.class`, database H2 `*.mv.db`, log) e i metadati locali dell'IDE, mantenendo committati `.project` e `.classpath`
 * **`documenti/`**: documentazione e modelli UML
   * `01_ProjectPlan/`: `Project_Plan.pdf`
   * `02_GestioneProgetto/`: Documento 2 (in preparazione)
