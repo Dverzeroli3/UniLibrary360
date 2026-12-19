@@ -20471,6 +20471,54 @@
 							"propertyLabel": {
 								"$ref": "AAAAAAGigMLUxs6l27U="
 							}
+						},
+						{
+							"_type": "UMLClassView",
+							"_id": "V3_UnicoPrestitoApertoTrigger",
+							"_parent": {
+								"$ref": "DIAG_3"
+							},
+							"model": {
+								"$ref": "CLS_UnicoPrestitoApertoTrigger"
+							},
+							"left": 420,
+							"top": 590,
+							"width": 391,
+							"height": 85,
+							"autoResize": false
+						},
+						{
+							"_type": "UMLClassView",
+							"_id": "V3_StoricoProtettoTrigger",
+							"_parent": {
+								"$ref": "DIAG_3"
+							},
+							"model": {
+								"$ref": "CLS_StoricoProtettoTrigger"
+							},
+							"left": 1010,
+							"top": 590,
+							"width": 665,
+							"height": 100,
+							"autoResize": false
+						},
+						{
+							"_type": "UMLDependencyView",
+							"_id": "V3_DEP_StoricoProtettoTrigger_UnicoPrestitoApertoTrigger",
+							"_parent": {
+								"$ref": "DIAG_3"
+							},
+							"model": {
+								"$ref": "DEP_StoricoProtettoTrigger_UnicoPrestitoApertoTrigger"
+							},
+							"tail": {
+								"$ref": "V3_StoricoProtettoTrigger"
+							},
+							"head": {
+								"$ref": "V3_UnicoPrestitoApertoTrigger"
+							},
+							"lineStyle": 1,
+							"points": "1010:637;811:635"
 						}
 					]
 				},
@@ -32116,6 +32164,330 @@
 															"target": {
 																"$ref": "PKG_DOMINIO"
 															}
+														},
+														{
+															"_type": "UMLClass",
+															"_id": "CLS_UnicoPrestitoApertoTrigger",
+															"_parent": {
+																"$ref": "PKG_JDBC"
+															},
+															"name": "UnicoPrestitoApertoTrigger",
+															"visibility": "public",
+															"isAbstract": false,
+															"isFinalSpecialization": false,
+															"isLeaf": false,
+															"documentation": "Trigger H2 TRG_PRESTITO_UNICO_APERTO (BEFORE INSERT, UPDATE su PRESTITO); estende org.h2.tools.TriggerAdapter. Registrato in db/schema.sql.",
+															"attributes": [
+																{
+																	"_type": "UMLAttribute",
+																	"_id": "CLS_UnicoPrestitoApertoTrigger_A0",
+																	"_parent": {
+																		"$ref": "CLS_UnicoPrestitoApertoTrigger"
+																	},
+																	"name": "SQLSTATE_VINCOLO",
+																	"visibility": "public",
+																	"isStatic": true,
+																	"isLeaf": false,
+																	"type": "String",
+																	"isReadOnly": false,
+																	"isOrdered": false,
+																	"isUnique": false,
+																	"isDerived": false,
+																	"aggregation": "none",
+																	"isID": false,
+																	"documentation": "\"45000\": SQLSTATE dei vincoli violati dai trigger"
+																}
+															],
+															"operations": [
+																{
+																	"_type": "UMLOperation",
+																	"_id": "CLS_UnicoPrestitoApertoTrigger_O0",
+																	"_parent": {
+																		"$ref": "CLS_UnicoPrestitoApertoTrigger"
+																	},
+																	"name": "fire",
+																	"visibility": "public",
+																	"isStatic": false,
+																	"isLeaf": false,
+																	"isAbstract": false,
+																	"parameters": [
+																		{
+																			"_type": "UMLParameter",
+																			"_id": "CLS_UnicoPrestitoApertoTrigger_O0_P0",
+																			"_parent": {
+																				"$ref": "CLS_UnicoPrestitoApertoTrigger_O0"
+																			},
+																			"name": "conn",
+																			"visibility": "public",
+																			"isStatic": false,
+																			"isLeaf": false,
+																			"type": "Connection",
+																			"isReadOnly": false,
+																			"isOrdered": false,
+																			"isUnique": false,
+																			"direction": "in"
+																		},
+																		{
+																			"_type": "UMLParameter",
+																			"_id": "CLS_UnicoPrestitoApertoTrigger_O0_P1",
+																			"_parent": {
+																				"$ref": "CLS_UnicoPrestitoApertoTrigger_O0"
+																			},
+																			"name": "oldRow",
+																			"visibility": "public",
+																			"isStatic": false,
+																			"isLeaf": false,
+																			"type": "ResultSet",
+																			"isReadOnly": false,
+																			"isOrdered": false,
+																			"isUnique": false,
+																			"direction": "in"
+																		},
+																		{
+																			"_type": "UMLParameter",
+																			"_id": "CLS_UnicoPrestitoApertoTrigger_O0_P2",
+																			"_parent": {
+																				"$ref": "CLS_UnicoPrestitoApertoTrigger_O0"
+																			},
+																			"name": "newRow",
+																			"visibility": "public",
+																			"isStatic": false,
+																			"isLeaf": false,
+																			"type": "ResultSet",
+																			"isReadOnly": false,
+																			"isOrdered": false,
+																			"isUnique": false,
+																			"direction": "in"
+																		}
+																	],
+																	"documentation": "Rifiuta un secondo prestito IN_CORSO/SCADUTO sulla stessa copia (vincolo 1)"
+																}
+															]
+														},
+														{
+															"_type": "UMLClass",
+															"_id": "CLS_StoricoProtettoTrigger",
+															"_parent": {
+																"$ref": "PKG_JDBC"
+															},
+															"name": "StoricoProtettoTrigger",
+															"visibility": "public",
+															"isAbstract": false,
+															"isFinalSpecialization": false,
+															"isLeaf": false,
+															"ownedElements": [
+																{
+																	"_type": "UMLDependency",
+																	"_id": "DEP_StoricoProtettoTrigger_UnicoPrestitoApertoTrigger",
+																	"_parent": {
+																		"$ref": "CLS_StoricoProtettoTrigger"
+																	},
+																	"source": {
+																		"$ref": "CLS_StoricoProtettoTrigger"
+																	},
+																	"target": {
+																		"$ref": "CLS_UnicoPrestitoApertoTrigger"
+																	},
+																	"visibility": "public"
+																}
+															],
+															"documentation": "Trigger H2 TRG_PRESTITO_STORICO e TRG_SANZIONE_STORICO (BEFORE UPDATE, DELETE); estende org.h2.tools.TriggerAdapter. Registrato in db/schema.sql.",
+															"attributes": [
+																{
+																	"_type": "UMLAttribute",
+																	"_id": "CLS_StoricoProtettoTrigger_A0",
+																	"_parent": {
+																		"$ref": "CLS_StoricoProtettoTrigger"
+																	},
+																	"name": "statoFinale",
+																	"visibility": "private",
+																	"isStatic": false,
+																	"isLeaf": false,
+																	"type": "String",
+																	"isReadOnly": false,
+																	"isOrdered": false,
+																	"isUnique": false,
+																	"isDerived": false,
+																	"aggregation": "none",
+																	"isID": false,
+																	"documentation": "CHIUSO per PRESTITO, PAGATA per SANZIONE"
+																}
+															],
+															"operations": [
+																{
+																	"_type": "UMLOperation",
+																	"_id": "CLS_StoricoProtettoTrigger_O0",
+																	"_parent": {
+																		"$ref": "CLS_StoricoProtettoTrigger"
+																	},
+																	"name": "init",
+																	"visibility": "public",
+																	"isStatic": false,
+																	"isLeaf": false,
+																	"isAbstract": false,
+																	"parameters": [
+																		{
+																			"_type": "UMLParameter",
+																			"_id": "CLS_StoricoProtettoTrigger_O0_P0",
+																			"_parent": {
+																				"$ref": "CLS_StoricoProtettoTrigger_O0"
+																			},
+																			"name": "conn",
+																			"visibility": "public",
+																			"isStatic": false,
+																			"isLeaf": false,
+																			"type": "Connection",
+																			"isReadOnly": false,
+																			"isOrdered": false,
+																			"isUnique": false,
+																			"direction": "in"
+																		},
+																		{
+																			"_type": "UMLParameter",
+																			"_id": "CLS_StoricoProtettoTrigger_O0_P1",
+																			"_parent": {
+																				"$ref": "CLS_StoricoProtettoTrigger_O0"
+																			},
+																			"name": "schemaName",
+																			"visibility": "public",
+																			"isStatic": false,
+																			"isLeaf": false,
+																			"type": "String",
+																			"isReadOnly": false,
+																			"isOrdered": false,
+																			"isUnique": false,
+																			"direction": "in"
+																		},
+																		{
+																			"_type": "UMLParameter",
+																			"_id": "CLS_StoricoProtettoTrigger_O0_P2",
+																			"_parent": {
+																				"$ref": "CLS_StoricoProtettoTrigger_O0"
+																			},
+																			"name": "triggerName",
+																			"visibility": "public",
+																			"isStatic": false,
+																			"isLeaf": false,
+																			"type": "String",
+																			"isReadOnly": false,
+																			"isOrdered": false,
+																			"isUnique": false,
+																			"direction": "in"
+																		},
+																		{
+																			"_type": "UMLParameter",
+																			"_id": "CLS_StoricoProtettoTrigger_O0_P3",
+																			"_parent": {
+																				"$ref": "CLS_StoricoProtettoTrigger_O0"
+																			},
+																			"name": "tableName",
+																			"visibility": "public",
+																			"isStatic": false,
+																			"isLeaf": false,
+																			"type": "String",
+																			"isReadOnly": false,
+																			"isOrdered": false,
+																			"isUnique": false,
+																			"direction": "in"
+																		},
+																		{
+																			"_type": "UMLParameter",
+																			"_id": "CLS_StoricoProtettoTrigger_O0_P4",
+																			"_parent": {
+																				"$ref": "CLS_StoricoProtettoTrigger_O0"
+																			},
+																			"name": "before",
+																			"visibility": "public",
+																			"isStatic": false,
+																			"isLeaf": false,
+																			"type": "boolean",
+																			"isReadOnly": false,
+																			"isOrdered": false,
+																			"isUnique": false,
+																			"direction": "in"
+																		},
+																		{
+																			"_type": "UMLParameter",
+																			"_id": "CLS_StoricoProtettoTrigger_O0_P5",
+																			"_parent": {
+																				"$ref": "CLS_StoricoProtettoTrigger_O0"
+																			},
+																			"name": "type",
+																			"visibility": "public",
+																			"isStatic": false,
+																			"isLeaf": false,
+																			"type": "int",
+																			"isReadOnly": false,
+																			"isOrdered": false,
+																			"isUnique": false,
+																			"direction": "in"
+																		}
+																	]
+																},
+																{
+																	"_type": "UMLOperation",
+																	"_id": "CLS_StoricoProtettoTrigger_O1",
+																	"_parent": {
+																		"$ref": "CLS_StoricoProtettoTrigger"
+																	},
+																	"name": "fire",
+																	"visibility": "public",
+																	"isStatic": false,
+																	"isLeaf": false,
+																	"isAbstract": false,
+																	"parameters": [
+																		{
+																			"_type": "UMLParameter",
+																			"_id": "CLS_StoricoProtettoTrigger_O1_P0",
+																			"_parent": {
+																				"$ref": "CLS_StoricoProtettoTrigger_O1"
+																			},
+																			"name": "conn",
+																			"visibility": "public",
+																			"isStatic": false,
+																			"isLeaf": false,
+																			"type": "Connection",
+																			"isReadOnly": false,
+																			"isOrdered": false,
+																			"isUnique": false,
+																			"direction": "in"
+																		},
+																		{
+																			"_type": "UMLParameter",
+																			"_id": "CLS_StoricoProtettoTrigger_O1_P1",
+																			"_parent": {
+																				"$ref": "CLS_StoricoProtettoTrigger_O1"
+																			},
+																			"name": "oldRow",
+																			"visibility": "public",
+																			"isStatic": false,
+																			"isLeaf": false,
+																			"type": "ResultSet",
+																			"isReadOnly": false,
+																			"isOrdered": false,
+																			"isUnique": false,
+																			"direction": "in"
+																		},
+																		{
+																			"_type": "UMLParameter",
+																			"_id": "CLS_StoricoProtettoTrigger_O1_P2",
+																			"_parent": {
+																				"$ref": "CLS_StoricoProtettoTrigger_O1"
+																			},
+																			"name": "newRow",
+																			"visibility": "public",
+																			"isStatic": false,
+																			"isLeaf": false,
+																			"type": "ResultSet",
+																			"isReadOnly": false,
+																			"isOrdered": false,
+																			"isUnique": false,
+																			"direction": "in"
+																		}
+																	],
+																	"documentation": "Vieta DELETE e modifiche di righe nello stato finale (PRE.5, SAN.4)"
+																}
+															]
 														}
 													],
 													"documentation": "Implementazioni JDBC dei repository sul database embedded H2; GestoreDatabase (Singleton) gestisce la connessione e lo schema."

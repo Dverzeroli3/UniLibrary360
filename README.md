@@ -41,8 +41,8 @@ UniLibrary360/
 |---|---|---|
 | 1. Project Plan | [Project_Plan.pdf](documenti/01_ProjectPlan/Project_Plan.pdf) | v1.1 |
 | 2. Gestione del progetto | [02_GestioneProgetto](documenti/02_GestioneProgetto/) | in preparazione |
-| 3. Requisiti e Software Quality | [Requisiti.pdf](documenti/03_Requisiti/Requisiti.pdf) | v1.0 |
-| 4. Software Design | [Design.pdf](documenti/04_Design/Design.pdf) | v0.3, in lavorazione |
+| 3. Requisiti e Software Quality | [Requisiti.pdf](documenti/03_Requisiti/Requisiti.pdf) | v1.1 |
+| 4. Software Design | [Design.pdf](documenti/04_Design/Design.pdf) | v0.4, in lavorazione |
 | 5. Testing | [05_Testing](documenti/05_Testing/) | in preparazione |
 | 6. Maintenance | [06_Maintenance](documenti/06_Maintenance/) | in preparazione |
 
@@ -60,6 +60,7 @@ Immagini dei diagrammi:
 - **Class Diagram**: [Dominio](documenti/04_Design/ClassDiagram/ClassDiagram_1_Dominio.png), [Servizi](documenti/04_Design/ClassDiagram/ClassDiagram_2_Servizi.png), [Persistenza](documenti/04_Design/ClassDiagram/ClassDiagram_3_Persistenza.png), [GUI](documenti/04_Design/ClassDiagram/ClassDiagram_4_GUI.png)
 - **Activity Diagram**: [Restituzione](documenti/04_Design/ActivityDiagram/Activity_Restituzione.png), [Controllo automatico](documenti/04_Design/ActivityDiagram/Activity_ControlloAutomatico.png)
 - **State Machine**: [Copia](documenti/04_Design/StateMachine/StateMachine_Copia.png), [Prestito](documenti/04_Design/StateMachine/StateMachine_Prestito.png), [Prenotazione](documenti/04_Design/StateMachine/StateMachine_Prenotazione.png), [Utente](documenti/04_Design/StateMachine/StateMachine_Utente.png)
+- **Database H2**: [Schema logico](documenti/04_Design/Database/SchemaDatabase_UniLibrary360.png), script [schema.sql](codice/UL360_UniLibrary/src/main/resources/db/schema.sql) e [dati_esempio.sql](codice/UL360_UniLibrary/src/main/resources/db/dati_esempio.sql)
 
 ## Architettura
 
@@ -72,12 +73,22 @@ Architettura a strati, con i package sotto `it.unibg.ul360`:
 | `dominio` | Entità (Volume, Copia, Utente, Prestito, Prenotazione, Sanzione…) ed enum di stato |
 | `dominio.politica` | Politiche di prestito per Studente e Docente (pattern **Strategy**) |
 | `persistenza` | Interfacce Repository (pattern **Repository/DAO**) |
-| `persistenza.jdbc` | Implementazioni JDBC su H2 e `GestoreDatabase` (pattern **Singleton**) |
+| `persistenza.jdbc` | Implementazioni JDBC su H2, `GestoreDatabase` (pattern **Singleton**) e i due trigger H2 |
 | `config` | Configurazione dell'applicazione |
+
+## Database
+
+La persistenza usa un database **H2 embedded**, creato al primo avvio nel file `data/ul360.mv.db` (escluso da Git).
+
+- [schema.sql](codice/UL360_UniLibrary/src/main/resources/db/schema.sql): 6 tabelle (`UTENTE`, `VOLUME`, `COPIA`, `PRESTITO`, `PRENOTAZIONE`, `SANZIONE`) e 3 trigger definiti da 2 classi Java in `persistenza.jdbc`: una copia può avere un solo prestito aperto (`UnicoPrestitoApertoTrigger`), prestiti e sanzioni non si cancellano e quelli chiusi o pagati non si modificano (`StoricoProtettoTrigger`).
+- [dati_esempio.sql](codice/UL360_UniLibrary/src/main/resources/db/dati_esempio.sql): dati di prova, caricati solo se il database è vuoto. Credenziali di prova: `B001` (bibliotecario), `1065001`–`1065004` (studenti), `D0101` e `D0102` (docenti), password `ul360` per tutti.
+- [SchemaDatabaseTest](codice/UL360_UniLibrary/src/test/java/it/unibg/ul360/persistenza/jdbc/SchemaDatabaseTest.java): 21 test JUnit 5 su schema, vincoli e trigger, eseguiti su un database H2 in memoria.
+
+Lo schema logico è nel [diagramma del database](documenti/04_Design/Database/SchemaDatabase_UniLibrary360.png) e nel Documento 4.
 
 ## Codice
 
-Il codice è in [`codice/UL360_UniLibrary`](codice/UL360_UniLibrary/). Al momento contiene lo **scheletro delle 49 classi** generato dal Class Diagram: firme e Javadoc sono presenti, i corpi dei metodi saranno implementati nella milestone M4.
+Il codice è in [`codice/UL360_UniLibrary`](codice/UL360_UniLibrary/). Contiene lo **scheletro delle classi** generato dal Class Diagram (firme e Javadoc, corpi dei metodi da implementare nella milestone M4). Sono già implementati `GestoreDatabase`, i due trigger H2 e il relativo test.
 
 Per compilare (serve JDK 17 e Maven):
 
