@@ -1,106 +1,209 @@
-# UniLibrary360
+<div align="center">
 
-Applicazione Java per gestire una biblioteca universitaria: catalogo dei libri, prestiti, prenotazioni e sanzioni.
+# 📚 UniLibrary360
 
-Progetto del corso di **Ingegneria del Software**, Università degli Studi di Bergamo, A.A. 2026/2027.
+**Sistema per la gestione di una biblioteca universitaria: catalogo, prestiti, prenotazioni e sanzioni**
 
-## Il team
+![Java](https://img.shields.io/badge/Java-17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-Build-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Swing](https://img.shields.io/badge/GUI-Java%20Swing-5382A1?style=for-the-badge)
+![H2](https://img.shields.io/badge/H2-Embedded-0000BB?style=for-the-badge)
+![JUnit5](https://img.shields.io/badge/JUnit-5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![StarUML](https://img.shields.io/badge/UML-StarUML%20v5-6D4C9F?style=for-the-badge)
 
-| Nome | Matricola | Si occupa di |
-|---|---|---|
-| Daniel Verzeroli | 1099658 | Architettura e codice principale |
-| Lorenzo Raineri | 1099841 | Requisiti e diagrammi UML |
-| Federico Raineri | 1099840 | Qualità, database e test |
+Progetto per il corso di **Ingegneria del Software**, **Anno Accademico 2026/2027**  
+**Docenti:** Prof. Angelo Gargantini · Prof.ssa Silvia Bonfanti  
+**Università degli Studi di Bergamo**
 
-## I documenti
+</div>
 
-| # | Documento | Dove si trova | Stato |
-|---|---|---|---|
-| 1 | Project Plan | [Project_Plan.pdf](documenti/01_ProjectPlan/Project_Plan.pdf) | v1.1 |
-| 2 | Gestione del progetto | [02_GestioneProgetto](documenti/02_GestioneProgetto/) | da fare |
-| 3 | Requisiti | [Requisiti.pdf](documenti/03_Requisiti/Requisiti.pdf) | v1.1 |
-| 4 | Design | [Design.pdf](documenti/04_Design/Design.pdf) | v1.0 |
-| 5 | Testing | [05_Testing](documenti/05_Testing/) | da fare |
-| 6 | Maintenance | [06_Maintenance](documenti/06_Maintenance/) | da fare |
+---
 
-## I diagrammi UML
+## 📑 Indice
 
-I diagrammi sono fatti con StarUML e stanno in due file separati:
+* [Panoramica del Progetto](#-panoramica-del-progetto)
+* [Funzionalità Principali](#-funzionalità-principali)
+* [Architettura e Design Pattern](#-architettura-e-design-pattern)
+* [Struttura del Repository](#-struttura-del-repository)
+* [Indice della Documentazione](#-indice-della-documentazione)
+* [Tecnologie e Strumenti Utilizzati](#-tecnologie-e-strumenti-utilizzati)
+* [Guida alla Compilazione ed Esecuzione](#-guida-alla-compilazione-ed-esecuzione)
+* [Credenziali Demo](#-credenziali-demo)
+* [Il Team di Sviluppo](#-il-team-di-sviluppo)
 
-- [UseCase_UniLibrary360.mdj](documenti/03_Requisiti/UseCase/UseCase_UniLibrary360.mdj): casi d'uso (Documento 3);
-- [UniLibrary360.mdj](documenti/04_Design/UniLibrary360.mdj): tutti gli altri diagrammi (Documento 4).
+---
 
-Le immagini, per vederli senza aprire StarUML:
+## 🎯 Panoramica del Progetto
 
-| Diagramma | Immagini |
-|---|---|
-| Casi d'uso | [Use Case Diagram](documenti/03_Requisiti/UseCase/UseCaseDiagram_UniLibrary360.png) |
-| Architettura | [Package](documenti/04_Design/Architettura/PackageDiagram_UniLibrary360.png), [Component](documenti/04_Design/Architettura/ComponentDiagram_UniLibrary360.png) |
-| Classi | [Dominio](documenti/04_Design/ClassDiagram/ClassDiagram_1_Dominio.png), [Servizi](documenti/04_Design/ClassDiagram/ClassDiagram_2_Servizi.png), [Persistenza](documenti/04_Design/ClassDiagram/ClassDiagram_3_Persistenza.png), [GUI](documenti/04_Design/ClassDiagram/ClassDiagram_4_GUI.png) |
-| Attività | [Restituzione](documenti/04_Design/ActivityDiagram/Activity_Restituzione.png), [Controllo automatico](documenti/04_Design/ActivityDiagram/Activity_ControlloAutomatico.png) |
-| Stati | [Copia](documenti/04_Design/StateMachine/StateMachine_Copia.png), [Prestito](documenti/04_Design/StateMachine/StateMachine_Prestito.png), [Prenotazione](documenti/04_Design/StateMachine/StateMachine_Prenotazione.png), [Utente](documenti/04_Design/StateMachine/StateMachine_Utente.png) |
-| Sequenza | [Registrare prestito](documenti/04_Design/SequenceDiagram/Sequence_RegistrarePrestito.png), [Registrare restituzione](documenti/04_Design/SequenceDiagram/Sequence_RegistrareRestituzione.png), [Prenotare volume](documenti/04_Design/SequenceDiagram/Sequence_PrenotareVolume.png) |
-| Comunicazione | [Rinnovare prestito](documenti/04_Design/CommunicationDiagram/Communication_RinnovarePrestito.png) |
-| Timing | [Prestito in ritardo](documenti/04_Design/TimingDiagram/Timing_PrestitoInRitardo.png) |
-| Database | [Schema del database](documenti/04_Design/Database/SchemaDatabase_UniLibrary360.png) |
+**UniLibrary360** è un'applicazione desktop in **Java** che gestisce una biblioteca universitaria: il catalogo dei volumi e delle loro copie fisiche, gli utenti (**studenti**, **docenti** e **bibliotecari**), i prestiti con i rinnovi, le code di prenotazione, le sanzioni per ritardo o danneggiamento e i controlli automatici giornalieri.
 
-## Il codice
+Il sistema è **stand-alone**: usa un database **H2 embedded** che si crea da solo al primo avvio, quindi non serve installare nessun DBMS esterno.
 
-Il progetto Java è in [`codice/UL360_UniLibrary`](codice/UL360_UniLibrary/).
+> **Stato attuale (milestone M3):** requisiti e design sono completi. Il codice contiene tutte le classi del Class Diagram con le firme dei metodi; il database (schema, trigger, dati di prova) e i suoi test sono già funzionanti. La logica applicativa e l'interfaccia grafica arrivano con le milestone M4 e M5.
 
-**Tecnologie:** Java 17, Maven, interfaccia grafica Swing, database H2, test con JUnit 5 e JaCoCo, log con Log4j2.
+---
 
-**Come aprirlo in Eclipse:** *File > Import > Existing Maven Projects* e scegli la cartella `codice/UL360_UniLibrary`.
+## ✨ Funzionalità Principali
 
-**Come compilarlo e testarlo** (servono JDK 17 e Maven):
+* **Catalogo e ricerca:** ricerca dei volumi per titolo, autore, ISBN, editore o argomento, con scheda del volume e disponibilità di ogni copia.
+* **Prestiti e restituzioni allo sportello:** il bibliotecario registra un prestito in 3 passi (cerca utente, inserisce l'inventario, conferma); alla restituzione il sistema chiude il prestito, calcola l'eventuale ritardo e registra i danni alla copia.
+* **Regole diverse per Studenti e Docenti (`Strategy`):** numero di prestiti contemporanei, durata del prestito, rinnovi e prenotazioni cambiano in base al tipo di utente (es. 3 prestiti da 30 giorni per uno studente, 10 da 60 giorni per un docente).
+* **Code di prenotazione:** se non ci sono copie disponibili l'utente si mette in coda; la copia restituita viene assegnata al primo in coda, che ha 3 giorni per ritirarla.
+* **Sanzioni e blocco:** 0,50 € per ogni giorno di ritardo (massimo 20 € per prestito) e sanzione per copia danneggiata; finché non paga, l'utente è bloccato per nuovi prestiti e prenotazioni.
+* **Area personale:** ogni utente vede i propri prestiti, le prenotazioni con la posizione in coda, le sanzioni e gli avvisi (prestiti in scadenza, copie da ritirare).
+* **Controlli automatici giornalieri:** il sistema segna i prestiti scaduti e fa decadere le prenotazioni non ritirate in tempo, passando la copia al successivo in coda.
+
+---
+
+## 🏛 Architettura e Design Pattern
+
+Il sistema è un unico progetto Maven organizzato con un'architettura **a strati**, con i package sotto `it.unibg.ul360`:
+
+```mermaid
+flowchart LR
+    GUI["gui<br/>(finestre e pannelli Swing)"]
+    SERV["servizi<br/>(prestiti, prenotazioni, sanzioni,<br/>catalogo, utenti, login, controlli)"]
+    DOM["dominio + dominio.politica<br/>(entità, stati, politiche di prestito)"]
+    REPO["persistenza<br/>(interfacce Repository)"]
+    JDBC["persistenza.jdbc<br/>(JDBC, GestoreDatabase, trigger)"]
+    H2[("data/ul360.mv.db<br/>H2 embedded")]
+
+    GUI --> SERV
+    SERV --> DOM
+    SERV --> REPO
+    JDBC -. "implementa" .-> REPO
+    JDBC --> DOM
+    JDBC --> H2
+```
+
+La classe `App` fa da punto di avvio: carica la configurazione (`config`), apre il database, crea repository e servizi e avvia l'interfaccia grafica.
+
+* **Design Pattern applicati:**
+  * **Strategy:** `PoliticaPrestito` (`PoliticaStudente`, `PoliticaDocente`), le regole di prestito per tipo di utente
+  * **Singleton:** `GestoreDatabase`, un'unica connessione al database H2
+  * **Repository / DAO:** interfacce in `persistenza` (`VolumeRepository`, `PrestitoRepository`, …) e implementazioni JDBC in `persistenza.jdbc`
+  * **Template Method:** i trigger H2 `UnicoPrestitoApertoTrigger` e `StoricoProtettoTrigger`
+
+Tutti i diagrammi UML e le scelte di design sono spiegati nel [Documento 4](documenti/04_Design/Design.pdf).
+
+---
+
+## 📂 Struttura del Repository
+
+Il repository separa la documentazione dal codice sorgente:
+
+* **`README.md`**: presentazione del progetto, guida all'avvio e indice generale
+* **`LICENSE`**: licenza MIT
+* **`documenti/`**: documentazione e modelli UML
+  * `01_ProjectPlan/`: `Project_Plan.pdf`
+  * `02_GestioneProgetto/`: Documento 2 (in preparazione)
+  * `03_Requisiti/`: `Requisiti.pdf` e, in `UseCase/`, il modello StarUML dei casi d'uso con la sua immagine
+  * `04_Design/`: `Design.pdf`, il modello StarUML `UniLibrary360.mdj` e le immagini dei diagrammi, una cartella per tipo (`Architettura/`, `ClassDiagram/`, `ActivityDiagram/`, `StateMachine/`, `SequenceDiagram/`, `CommunicationDiagram/`, `TimingDiagram/`, `Database/`)
+  * `05_Testing/`: Documento 5 (in preparazione)
+  * `06_Maintenance/`: Documento 6 (in preparazione)
+* **`codice/`**: progetto Eclipse / Maven
+  * `UL360_UniLibrary/`: sorgenti in `src/main/java`, script del database in `src/main/resources/db`, test in `src/test/java`
+
+---
+
+## 📚 Indice della Documentazione
+
+La documentazione è divisa nei **6 documenti** previsti dalle linee guida del corso, nella cartella `documenti/`:
+
+* [**Documento 1: Project Plan**](documenti/01_ProjectPlan/Project_Plan.pdf) (v1.1)  
+  *Contenuto:* i punti del Project Plan: modello di processo iterativo e incrementale ispirato a Scrum, organizzazione del team, standard, gestione dei rischi, staffing, milestone e strumenti.
+
+* [**Documento 2: Gestione del Progetto**](documenti/02_GestioneProgetto/) (in preparazione)  
+  *Contenuto:* ciclo di vita del software, configuration management (Git, branch, Pull Request, bacheca Kanban su GitHub Projects) e organizzazione del team.
+
+* [**Documento 3: Requisiti e Software Quality**](documenti/03_Requisiti/Requisiti.pdf) (v1.1)  
+  *Contenuto:* specifica in stile IEEE 830, elicitazione, 25 casi d'uso con [Use Case Diagram](documenti/03_Requisiti/UseCase/UseCaseDiagram_UniLibrary360.png), requisiti funzionali e non funzionali, macchine a stati e qualità del software.
+
+* [**Documento 4: Software Design**](documenti/04_Design/Design.pdf) (v1.0)  
+  *Contenuto:* modellazione UML con StarUML: viste architetturali ([Package](documenti/04_Design/Architettura/PackageDiagram_UniLibrary360.png) e [Component](documenti/04_Design/Architettura/ComponentDiagram_UniLibrary360.png)), [Class Diagram](documenti/04_Design/ClassDiagram/) e generazione del codice, [Activity](documenti/04_Design/ActivityDiagram/), [State Machine](documenti/04_Design/StateMachine/), [Sequence](documenti/04_Design/SequenceDiagram/), [Communication](documenti/04_Design/CommunicationDiagram/) e [Timing](documenti/04_Design/TimingDiagram/) Diagram, [schema del database](documenti/04_Design/Database/SchemaDatabase_UniLibrary360.png), design pattern, metriche (JDepend, CK, McCabe) e tracciabilità dei casi d'uso.
+
+* [**Documento 5: Testing**](documenti/05_Testing/) (in preparazione)  
+  *Contenuto:* strategia di test, test di unità e integrazione con JUnit 5 e copertura del codice con JaCoCo (obiettivo oltre il 75%).
+
+* [**Documento 6: Maintenance**](documenti/06_Maintenance/) (in preparazione)  
+  *Contenuto:* analisi statica del codice, refactoring e manutenzione.
+
+---
+
+## 🛠 Tecnologie e Strumenti Utilizzati
+
+* **Linguaggio di Programmazione:** Java 17 (LTS)
+* **Build Automation e Dipendenze:** Apache Maven
+* **Interfaccia Grafica:** Java Swing
+* **Database Embedded:** H2 2.3 tramite JDBC
+* **Logging:** Log4j2
+* **Unit & Integration Testing:** JUnit 5 (Jupiter), copertura con JaCoCo
+* **IDE & Analisi Statica:** Eclipse IDE, SonarLint / PMD, JDepend
+* **Modellazione UML:** StarUML v5 (anche per generare lo scheletro del codice dal Class Diagram)
+* **Documentazione:** LaTeX
+* **Version Control & Collaboration:** Git, GitHub (branch `docs/`, `feature/`, `fix/`, Pull Request con revisione, Issues, Milestone, Project Board Kanban)
+
+---
+
+## 🚀 Guida alla Compilazione ed Esecuzione
+
+### Prerequisiti
+* **Java Development Kit (JDK):** versione 17 o superiore
+* **Apache Maven:** oppure M2E integrato in Eclipse
+* **Eclipse IDE:** opzionale, per lavorare sul progetto
+
+### 1. Importazione in Eclipse
+*File → Import → Existing Maven Projects* e selezionare la cartella `codice/UL360_UniLibrary`.
+
+### 2. Compilazione e Test (Maven)
+Posizionarsi nella cartella del progetto Maven ed eseguire:
 
 ```bash
 cd codice/UL360_UniLibrary
-mvn compile   # compila
-mvn test      # esegue i test e crea il report di copertura in target/site/jacoco
+mvn clean test
 ```
 
-**A che punto è:** ci sono tutte le classi del Class Diagram, ma per ora solo con le firme dei metodi (il codice vero arriva con la milestone M4). Sono già completi il database (`GestoreDatabase`, schema, dati di prova e 2 trigger) e i suoi 21 test.
+Il report di copertura di JaCoCo viene creato in `target/site/jacoco/index.html`.
 
-### Come è organizzato
+*(In Eclipse: tasto destro sul progetto → **Run As → Maven test**).*
 
-Il codice è diviso in strati, tutti sotto il package `it.unibg.ul360`:
+### 3. Avvio dell'Applicazione
+*Disponibile dalla milestone M4.* Da Eclipse: aprire `App.java` (package `it.unibg.ul360`) → tasto destro → **Run As → Java Application**.
 
-| Package | Cosa contiene |
-|---|---|
-| `gui` | Le finestre dell'applicazione (Swing) |
-| `servizi` | Le operazioni: prestiti, prenotazioni, catalogo, sanzioni, utenti, login |
-| `dominio` | Le entità: libro, copia, utente, prestito, prenotazione, sanzione |
-| `dominio.politica` | Le regole di prestito diverse per studenti e docenti |
-| `persistenza` | Le interfacce per leggere e salvare i dati |
-| `persistenza.jdbc` | Il collegamento al database H2 |
-| `config` | La configurazione |
+> Al primo avvio il sistema crea il database H2 nel file `data/ul360.mv.db` (escluso da Git) e carica i dati di prova se il database è vuoto.
 
-Design pattern usati: **Strategy** (regole di prestito), **Singleton** (connessione al database), **Repository/DAO** (accesso ai dati), **Template Method** (trigger del database). Sono spiegati nel Documento 4.
+---
 
-### Il database
+## 🔑 Credenziali Demo
 
-Il database H2 si crea da solo al primo avvio, nel file `data/ul360.mv.db` (che non va su Git). Le tabelle sono in [schema.sql](codice/UL360_UniLibrary/src/main/resources/db/schema.sql), i dati di prova in [dati_esempio.sql](codice/UL360_UniLibrary/src/main/resources/db/dati_esempio.sql).
+Tutti gli account dei dati di prova ([dati_esempio.sql](codice/UL360_UniLibrary/src/main/resources/db/dati_esempio.sql)) usano la password **`ul360`**:
 
-Utenti di prova, tutti con password `ul360`:
+| Ruolo | Codice di accesso | Nome | Password |
+| :--- | :--- | :--- | :--- |
+| **Bibliotecario** | `B001` | Maria Rossi | `ul360` |
+| **Studente** | `1065001` | Luca Bianchi | `ul360` |
+| **Studente** | `1065002` | Marco Neri | `ul360` |
+| **Studente** | `1065003` | Giulia Verdi | `ul360` |
+| **Studente** (disattivato) | `1065004` | Sara Galli | `ul360` |
+| **Docente** | `D0101` | Paolo Ferri | `ul360` |
+| **Docente** | `D0102` | Anna Colombo | `ul360` |
 
-| Ruolo | Codice per il login |
-|---|---|
-| Bibliotecario | `B001` |
-| Studenti | `1065001`, `1065002`, `1065003`, `1065004` |
-| Docenti | `D0101`, `D0102` |
+> Lo studente `1065004` è disattivato apposta, per provare il rifiuto dell'accesso.
 
-## Le tappe del progetto
+---
 
-| Milestone | Date | Obiettivo |
-|---|---|---|
-| M1 | 17–27/11/2026 | Avvio e Project Plan |
-| M2 | 28/11–06/12/2026 | Requisiti |
-| M3 | 07–20/12/2026 | Design UML |
-| M4 | 21/12/2026–02/01/2027 | Codice principale e database |
-| M5 | 03–09/01/2027 | Interfaccia grafica, test e consegna del codice |
-| Esame | 14/01/2027 | Presentazione del progetto |
+## 👥 Il Team di Sviluppo
 
-## Licenza
+| Ruolo | Nome e Cognome | Matricola | Account GitHub |
+| :--- | :--- | :---: | :--- |
+| **Architettura e Core Applicativo** | Verzeroli Daniel | `1099658` | [@Dverzeroli3](https://github.com/Dverzeroli3) |
+| **Requisiti e Modellazione UML** | Raineri Lorenzo | `1099841` | [@LoreRai](https://github.com/LoreRai) |
+| **Qualità, Persistenza e Test** | Raineri Federico | `1099840` | [@FedericoRaineri05](https://github.com/FedericoRaineri05) |
 
-Licenza MIT: vedi [LICENSE](LICENSE).
+---
+
+<div align="center">
+
+Distribuito con licenza **MIT**: vedi [LICENSE](LICENSE).
+
+</div>
