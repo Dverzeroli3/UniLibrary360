@@ -117,10 +117,10 @@ La documentazione è divisa nei **6 documenti** previsti dalle linee guida del c
 * [**Documento 2: Gestione del Progetto**](documenti/02_GestioneProgetto/) (in preparazione)  
   *Contenuto:* ciclo di vita del software, configuration management (Git, branch, Pull Request, bacheca Kanban su GitHub Projects) e organizzazione del team.
 
-* [**Documento 3: Requisiti e Software Quality**](documenti/03_Requisiti/Requisiti.pdf) (v1.1)  
+* [**Documento 3: Requisiti e Software Quality**](documenti/03_Requisiti/Requisiti.pdf) (v1.2)  
   *Contenuto:* specifica in stile IEEE 830, elicitazione, 25 casi d'uso con [Use Case Diagram](documenti/03_Requisiti/UseCase/UseCaseDiagram_UniLibrary360.png), requisiti funzionali e non funzionali, macchine a stati e qualità del software.
 
-* [**Documento 4: Software Design**](documenti/04_Design/Design.pdf) (v1.0)  
+* [**Documento 4: Software Design**](documenti/04_Design/Design.pdf) (v1.1)  
   *Contenuto:* modellazione UML con StarUML: viste architetturali ([Package](documenti/04_Design/Architettura/PackageDiagram_UniLibrary360.png) e [Component](documenti/04_Design/Architettura/ComponentDiagram_UniLibrary360.png)), [Class Diagram](documenti/04_Design/ClassDiagram/) e generazione del codice, [Activity](documenti/04_Design/ActivityDiagram/), [State Machine](documenti/04_Design/StateMachine/), [Sequence](documenti/04_Design/SequenceDiagram/), [Communication](documenti/04_Design/CommunicationDiagram/) e [Timing](documenti/04_Design/TimingDiagram/) Diagram, [schema del database](documenti/04_Design/Database/SchemaDatabase_UniLibrary360.png), design pattern, metriche (JDepend, CK, McCabe) e tracciabilità dei casi d'uso.
 
 * [**Documento 5: Testing**](documenti/05_Testing/) (in preparazione)  
